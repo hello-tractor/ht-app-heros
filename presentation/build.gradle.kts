@@ -34,10 +34,6 @@ android {
     }
 
     buildFeatures {
-        compose = true
-    }
-    composeOptions {
-        kotlinCompilerExtensionVersion = "1.5.3"
     }
 }
 
@@ -52,11 +48,7 @@ dependencies {
     implementation("androidx.fragment:fragment-ktx:1.5.7")
     implementation(project(":domain"))
 
-    // Jetpack Compose
-    implementation("androidx.activity:activity-compose:1.7.2")
-    implementation("androidx.compose.ui:ui:1.5.3")
-    implementation("androidx.compose.material:material:1.5.3")
-    implementation("androidx.compose.ui:ui-tooling:1.5.3")
+    // (Compose removed — XML RecyclerView UI is used)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)

@@ -4,6 +4,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.hellotractor.notes.domain.GetNotesUseCase
 import com.hellotractor.notes.domain.model.Note
+import com.hellotractor.notes.presentation.AppContainer
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -13,7 +14,8 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
 class FarmsViewModel(
-    private val getNotesUseCase: GetNotesUseCase = GetNotesUseCase()
+    // Default uses the AppContainer-provided repository. The app must initialize AppContainer.notesRepository
+    private val getNotesUseCase: GetNotesUseCase = GetNotesUseCase(AppContainer.notesRepository)
 ) : ViewModel() {
 
     private val _state = MutableStateFlow(FarmsState(isLoading = true))

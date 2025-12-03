@@ -1,37 +1,28 @@
 package com.hellotractor.android.notes
 
 import android.os.Bundle
-import androidx.activity.compose.setContent
-import androidx.activity.viewModels
-import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.collectAsState
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
-import androidx.fragment.app.commit
-import com.hellotractor.notes.presentation.farms.FarmsScreen
-import com.hellotractor.notes.presentation.farms.FarmsViewModel
+import androidx.activity.enableEdgeToEdge
+import com.hellotractor.notes.presentation.AppContainer
+import com.hellotractor.notes.data.DataModule
 
 class MainActivity : AppCompatActivity() {
-
-    private val viewModel: FarmsViewModel by viewModels()
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
 
-        // Host the Compose FarmsScreen directly from the Activity
-        setContent {
-            val state by viewModel.state.collectAsState()
-            FarmsScreen(state = state) { event ->
-                viewModel.onEvent(event)
-            }
+        // Initialize manual DI
+        AppContainer.notesRepository = DataModule.provideNotesRepository()
+
+        // Use the XML activity layout which contains a fragment container
+        setContentView(R.layout.activity_main)
+
+        // Load the FarmsFragment into the container if not already present
+        if (supportFragmentManager.findFragmentById(R.id.fragment_container) == null) {
+            supportFragmentManager.beginTransaction()
+                .replace(R.id.fragment_container, com.hellotractor.notes.presentation.farms.FarmsFragment())
+                .commit()
         }
-
-
-
-
-
     }
 }

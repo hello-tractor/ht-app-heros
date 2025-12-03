@@ -42,6 +42,3 @@ Known limitations and TODOs
 - No unit tests were added; I recommend adding ViewModel unit tests for sorting and error handling.
 - For production, move networking into the `data` module and inject repositories via DI (Hilt/Koin).
 
-If you want, I can:
-- Add a unit test targeting `FarmsViewModel` ordering logic.
-- Remove the old XML layouts and adapter to clean up the codebase.

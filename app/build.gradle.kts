@@ -37,10 +37,6 @@ android {
     }
 
     buildFeatures {
-        compose = true
-    }
-    composeOptions {
-        kotlinCompilerExtensionVersion = "1.5.3"
     }
 }
 
@@ -52,12 +48,10 @@ dependencies {
     implementation(libs.androidx.constraintlayout)
     implementation("androidx.fragment:fragment-ktx:1.5.7")
     implementation(project(":presentation"))
+    implementation(project(":data"))
+    implementation(project(":domain"))
 
-    // Jetpack Compose
-    implementation("androidx.activity:activity-compose:1.7.2")
-    implementation("androidx.compose.ui:ui:1.5.3")
-    implementation("androidx.compose.material:material:1.5.3")
-    implementation("androidx.compose.ui:ui-tooling:1.5.3")
+    // Using XML layouts and fragments; Compose support removed for now.
 //    implementation("androidx.compose.material:material-icons-extended:1.5.3")
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)

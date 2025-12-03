@@ -1,5 +1,5 @@
 # 📱 Hello Android Heros
-A multi‑module Android application fully written in Kotlin, following the MVI (Model–View–Intent) architecture pattern. 
+A multi‑module Android application fully written in Kotlin, following the MVI (Model–View–Intent) architecture pattern.
 This project demonstrates clean separation of concerns, scalability, and maintainability for modern Android development.
 <br /><br />
 
