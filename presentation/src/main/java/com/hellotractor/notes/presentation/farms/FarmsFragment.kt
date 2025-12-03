@@ -66,7 +66,7 @@ class FarmsFragment : Fragment() {
         // Pull to refresh or a refresh button could call viewModel.onEvent(FarmsEvent.Refresh)
     }
 
-    private fun onNoteClicked(note: Note) {
-        // placeholder: could navigate to detail screen
-    }
+    // private fun onNoteClicked(note: Note) {
+    //     // placeholder: could navigate to detail screen
+    // }
 }
