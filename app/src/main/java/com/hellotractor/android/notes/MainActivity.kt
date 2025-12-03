@@ -3,6 +3,8 @@ package com.hellotractor.android.notes
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import androidx.activity.enableEdgeToEdge
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
 import com.hellotractor.notes.presentation.AppContainer
 import com.hellotractor.notes.data.DataModule
 
@@ -12,13 +14,16 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
 
-        // Initialize manual DI
         AppContainer.notesRepository = DataModule.provideNotesRepository()
 
-        // Use the XML activity layout which contains a fragment container
         setContentView(R.layout.activity_main)
 
-        // Load the FarmsFragment into the container if not already present
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
+            val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
+            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
+            insets
+        }
+
         if (supportFragmentManager.findFragmentById(R.id.fragment_container) == null) {
             supportFragmentManager.beginTransaction()
                 .replace(R.id.fragment_container, com.hellotractor.notes.presentation.farms.FarmsFragment())

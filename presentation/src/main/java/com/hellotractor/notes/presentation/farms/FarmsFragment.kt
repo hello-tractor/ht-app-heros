@@ -17,6 +17,7 @@ import com.hellotractor.notes.domain.model.Note
 import com.hellotractor.notes.presentation.R
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
+import android.widget.Toast
 
 class FarmsFragment : Fragment() {
 
@@ -33,7 +34,8 @@ class FarmsFragment : Fragment() {
         val spinner = view.findViewById<Spinner>(R.id.sortSpinner)
         val progress = view.findViewById<ProgressBar>(R.id.progress)
         val message = view.findViewById<TextView>(R.id.message)
-        val recycler = view.findViewById<RecyclerView>(R.id.recyclerView)
+    val recycler = view.findViewById<RecyclerView>(R.id.recyclerView)
+    val swipe = view.findViewById<androidx.swiperefreshlayout.widget.SwipeRefreshLayout>(R.id.swipeRefresh)
 
         adapter = FarmsAdapter { note -> onNoteClicked(note) }
         recycler.layoutManager = LinearLayoutManager(requireContext())
@@ -45,11 +47,13 @@ class FarmsFragment : Fragment() {
 
         lifecycleScope.launch {
             viewModel.state.collectLatest { state ->
-                progress.visibility = if (state.isLoading) View.VISIBLE else View.GONE
+
+                progress.visibility = if (state.isLoading && state.notes.isEmpty()) View.VISIBLE else View.GONE
+
+                swipe.isRefreshing = state.isLoading && state.notes.isNotEmpty()
                 message.visibility = if (state.notes.isEmpty() && !state.isLoading) View.VISIBLE else View.GONE
                 message.text = state.errorMessage ?: if (state.notes.isEmpty()) "No farms found" else ""
                 adapter.submitList(state.notes)
-                // update spinner selection based on Order
                 spinner.setSelection(if (state.selectedOrder == Order.DATE) 0 else 1)
             }
         }
@@ -63,10 +67,13 @@ class FarmsFragment : Fragment() {
             override fun onNothingSelected(parent: android.widget.AdapterView<*>) {}
         })
 
-        // Pull to refresh or a refresh button could call viewModel.onEvent(FarmsEvent.Refresh)
+        swipe.setOnRefreshListener {
+            viewModel.onEvent(FarmsEvent.Refresh)
+        }
     }
 
-    // private fun onNoteClicked(note: Note) {
-    //     // placeholder: could navigate to detail screen
-    // }
+    private fun onNoteClicked(note: Note) {
+      
+        Toast.makeText(requireContext(), note.title, Toast.LENGTH_SHORT).show()
+    }
 }

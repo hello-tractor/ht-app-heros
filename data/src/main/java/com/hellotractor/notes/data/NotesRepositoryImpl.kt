@@ -21,8 +21,6 @@ class NotesRepositoryImpl(
 ) : NotesRepository {
 
     override suspend fun getNotes(): List<Note> = withContext(Dispatchers.IO) {
-        // For offline / demo mode return a local dump of notes.
-        // The original network fetch is below
 
         val now = System.currentTimeMillis()
         val samples = listOf(

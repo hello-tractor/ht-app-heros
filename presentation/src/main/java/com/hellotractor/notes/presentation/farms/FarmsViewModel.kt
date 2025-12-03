@@ -14,7 +14,7 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
 class FarmsViewModel(
-    // Default uses the AppContainer-provided repository. The app must initialize AppContainer.notesRepository
+   
     private val getNotesUseCase: GetNotesUseCase = GetNotesUseCase(AppContainer.notesRepository)
 ) : ViewModel() {
 
