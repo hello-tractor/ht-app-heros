@@ -1,23 +1,24 @@
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
-    alias(libs.plugins.ksp)
-    alias(libs.plugins.ktLint)
-    alias(libs.plugins.protobuf)
-    alias(libs.plugins.hiltApplication)
-    alias(libs.plugins.google.crashlytics)
-    alias(libs.plugins.android.application)
-    alias(libs.plugins.jetbrains.kotlin.android)
+    alias(libs.plugins.android.application)      // Android plugin first
+    alias(libs.plugins.jetbrains.kotlin.android) // Kotlin plugin next
+    alias(libs.plugins.ksp)                      // KSP AFTER Kotlin
     alias(libs.plugins.jetbrains.kotlin.parcelize)
     alias(libs.plugins.safe.args.navigation)
+    alias(libs.plugins.hiltApplication)
+    alias(libs.plugins.google.crashlytics)
     alias(libs.plugins.google.services)
+    alias(libs.plugins.ktLint)
+    alias(libs.plugins.protobuf)
 }
+
 
 android {
     namespace = "com.hellotractor.android.notes"
-    compileSdk {
-        version = release(36)
-    }
+    compileSdk =36
+
+
 
     defaultConfig {
         applicationId = "com.hellotractor.android.notes"
@@ -28,6 +29,11 @@ android {
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
+
+    buildFeatures {
+        viewBinding = true  // ✅ Add this line
+    }
+
 
     buildTypes {
         release {
@@ -46,6 +52,9 @@ android {
         compilerOptions {
             jvmTarget = JvmTarget.JVM_11
         }
+    }
+    buildFeatures {
+        viewBinding = true  // ✅ Enable view binding here
     }
 }
 
@@ -74,7 +83,7 @@ dependencies {
     implementation(libs.firebase.auth)
     ksp(libs.hilt.compiler)
 
-    implementation(libs.bundles.review)
+//    implementation(libs.bundles.review)
     implementation(libs.bundles.otp)
     implementation(libs.firebase.remote.config)
 

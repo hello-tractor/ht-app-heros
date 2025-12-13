@@ -1,3 +1,13 @@
 <resources>
     <string name="app_name">Notes</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <!-- Farms Screen -->
+    <string name="farms_list">Farms List</string>
+    <string name="sort_by">Sort by:</string>
+    <string name="order_by_date">Date Created</string>
+    <string name="order_by_category">Category</string>
+    <string name="order_by_type">Type</string>
+    <string name="no_farms_found">No farms found</string>
+    <string name="error_loading_farms">Error loading farms</string>
 </resources>
