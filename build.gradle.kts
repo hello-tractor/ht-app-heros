@@ -10,5 +10,4 @@ plugins {
     alias(libs.plugins.hiltApplication) apply false
     alias(libs.plugins.jetbrains.kotlin.parcelize) apply false
     alias(libs.plugins.ktLint) apply false
-    alias(libs.plugins.google.services) apply false
 }

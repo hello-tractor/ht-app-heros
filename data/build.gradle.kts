@@ -11,9 +11,7 @@ plugins {
 
 android {
     namespace = "com.hellotractor.notes.data"
-    compileSdk {
-        version = release(36)
-    }
+    compileSdk = 36
 
     defaultConfig {
         minSdk = 24

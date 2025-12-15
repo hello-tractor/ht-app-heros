@@ -5,19 +5,17 @@ plugins {
     alias(libs.plugins.ktLint)
     alias(libs.plugins.protobuf)
     alias(libs.plugins.hiltApplication)
+    alias(libs.plugins.ksp)
     alias(libs.plugins.google.crashlytics)
     alias(libs.plugins.android.application)
     alias(libs.plugins.jetbrains.kotlin.android)
     alias(libs.plugins.jetbrains.kotlin.parcelize)
     alias(libs.plugins.safe.args.navigation)
-    alias(libs.plugins.google.services)
 }
 
 android {
     namespace = "com.hellotractor.android.notes"
-    compileSdk {
-        version = release(36)
-    }
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.hellotractor.android.notes"
@@ -27,6 +25,10 @@ android {
         versionName = "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildFeatures {
+        viewBinding = true
     }
 
     buildTypes {
@@ -72,6 +74,7 @@ dependencies {
     implementation(libs.google.firebase.messaging)
     implementation(libs.firebase.database)
     implementation(libs.firebase.auth)
+    implementation(libs.junit)
     ksp(libs.hilt.compiler)
 
     implementation(libs.bundles.review)
