@@ -11,7 +11,7 @@ import com.hellotractor.notes.domain.models.Note
 import java.text.SimpleDateFormat
 import java.util.*
 
-class FarmsAdapter : ListAdapter<Note, FarmsAdapter.FarmViewHolder>(FarmDiffCallback()) {
+class FarmsAdapter(var listener: FarmListListener) :  ListAdapter<Note, FarmsAdapter.FarmViewHolder>(FarmDiffCallback()) {
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): FarmViewHolder {
         val binding = ItemFarmBinding.inflate(
@@ -19,7 +19,7 @@ class FarmsAdapter : ListAdapter<Note, FarmsAdapter.FarmViewHolder>(FarmDiffCall
             parent,
             false
         )
-        return FarmViewHolder(binding)
+        return FarmViewHolder(binding,listener)
     }
 
     override fun onBindViewHolder(holder: FarmViewHolder, position: Int) {
@@ -27,7 +27,8 @@ class FarmsAdapter : ListAdapter<Note, FarmsAdapter.FarmViewHolder>(FarmDiffCall
     }
 
     class FarmViewHolder(
-        private val binding: ItemFarmBinding
+        private val binding: ItemFarmBinding,
+        private  val listener: FarmListListener
     ) : RecyclerView.ViewHolder(binding.root) {
 
         private val dateFormatter = SimpleDateFormat("MMM dd, yyyy", Locale.getDefault())
@@ -48,6 +49,10 @@ class FarmsAdapter : ListAdapter<Note, FarmsAdapter.FarmViewHolder>(FarmDiffCall
 
                 // Show content if available
                 textViewDescription.text = note.content
+            }
+            binding.root.setOnClickListener {
+                val farmId = note.id
+                listener.onFarmSelected(farmId)
             }
         }
     }

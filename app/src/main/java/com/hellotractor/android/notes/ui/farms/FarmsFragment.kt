@@ -21,7 +21,7 @@ import com.hellotractor.notes.domain.models.Note
 
 
 @AndroidEntryPoint
-class FarmsFragment : Fragment() {
+class FarmsFragment : Fragment(), FarmListListener {
 
     private var _binding: FragmentFarmsBinding? = null
     private val binding get() = _binding!!
@@ -48,7 +48,7 @@ class FarmsFragment : Fragment() {
     }
 
     private fun setupRecyclerView() {
-        farmsAdapter = FarmsAdapter()
+        farmsAdapter = FarmsAdapter(this)
         binding.recyclerViewFarms.apply {
             layoutManager = LinearLayoutManager(requireContext())
             adapter = farmsAdapter
@@ -164,5 +164,16 @@ class FarmsFragment : Fragment() {
     override fun onDestroyView() {
         super.onDestroyView()
         _binding = null
+    }
+
+    override fun onFarmSelected(farmid: Long) {
+        val farmDetailFragment = FarmDetailFragment.newInstance(farmid)
+        val containerId = (view?.parent as? ViewGroup)?.id ?: android.R.id.content
+        // Navigate to FarmDetailFragment
+        parentFragmentManager.beginTransaction()
+            .replace(containerId, farmDetailFragment)
+            .addToBackStack("farm_detail")
+            .commit()
+
     }
 }
