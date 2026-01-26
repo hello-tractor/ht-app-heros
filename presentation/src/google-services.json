@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "36392057532",
+    "project_id": "kerabie-bedf1",
+    "storage_bucket": "kerabie-bedf1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:36392057532:android:89b71d9a630baa9badaeb9",
+        "android_client_info": {
+          "package_name": "com.hellotractor.android.notes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBc4LqdmDpH_nk1DqQfW5irMmrZbexa3Gk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:36392057532:android:1af56acee82a02d8adaeb9",
+        "android_client_info": {
+          "package_name": "com.hellotractor.notes.presentation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBc4LqdmDpH_nk1DqQfW5irMmrZbexa3Gk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

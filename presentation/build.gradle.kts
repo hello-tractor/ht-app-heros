@@ -5,12 +5,12 @@ plugins {
     alias(libs.plugins.ktLint)
     alias(libs.plugins.protobuf)
     alias(libs.plugins.hiltApplication)
-    alias(libs.plugins.google.crashlytics)
-    alias(libs.plugins.android.application)
+
+    alias(libs.plugins.android.library)
     alias(libs.plugins.jetbrains.kotlin.android)
     alias(libs.plugins.jetbrains.kotlin.parcelize)
     alias(libs.plugins.safe.args.navigation)
-    alias(libs.plugins.google.services)
+
 }
 
 android {
@@ -24,6 +24,9 @@ android {
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         //consumerProguardFiles("consumer-rules.pro")
+    }
+    buildFeatures {
+        viewBinding  = true
     }
 
     buildTypes {
