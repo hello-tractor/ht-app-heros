@@ -43,7 +43,7 @@ class FarmsFragment : Fragment() {
         super.onViewCreated(view, savedInstanceState)
 
         setupRecyclerView()
-        setupSpinner()
+        setupDropdown()
         observeViewModel()
 
         // Trigger the initial load
@@ -64,32 +64,22 @@ class FarmsFragment : Fragment() {
         binding.rvFarms.addItemDecoration(dividerItemDecoration)
     }
 
-    private fun setupSpinner() {
+    private fun setupDropdown() {
         val sortOptions = listOf("Date", "Category")
-        val spinnerAdapter = ArrayAdapter(
+        val dropdownAdapter = ArrayAdapter(
             requireContext(),
-            android.R.layout.simple_spinner_item,
+            android.R.layout.simple_dropdown_item_1line,
             sortOptions
         )
-        spinnerAdapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item)
-        binding.spinnerSort.adapter = spinnerAdapter
+        binding.actvSort.setAdapter(dropdownAdapter)
 
-        binding.spinnerSort.onItemSelectedListener = object : AdapterView.OnItemSelectedListener {
-            override fun onItemSelected(parent: AdapterView<*>?, view: View?, position: Int, id: Long) {
-                if (!isSpinnerInitialized) {
-                    isSpinnerInitialized = true
-                    return
-                }
-
-                val orderType = when (position) {
-                    0 -> OrderType.DATE
-                    1 -> OrderType.CATEGORY
-                    else -> OrderType.DATE
-                }
-                viewModel.setEvent(Event.OnOrderSelected(orderType))
+        binding.actvSort.setOnItemClickListener { _, _, position, _ ->
+            val orderType = when (position) {
+                0 -> OrderType.DATE
+                1 -> OrderType.CATEGORY
+                else -> OrderType.DATE
             }
-
-            override fun onNothingSelected(parent: AdapterView<*>?) {}
+            viewModel.setEvent(Event.OnOrderSelected(orderType))
         }
     }
 
@@ -133,10 +123,10 @@ class FarmsFragment : Fragment() {
             }
         }
         
-        // Ensure Spinner aligns with state
-        val spinnerPosition = if (state.selectedOrder == OrderType.DATE) 0 else 1
-        if (binding.spinnerSort.selectedItemPosition != spinnerPosition) {
-            binding.spinnerSort.setSelection(spinnerPosition)
+        // Ensure Dropdown aligns with state
+        val sortText = if (state.selectedOrder == OrderType.DATE) "Date" else "Category"
+        if (binding.actvSort.text.toString() != sortText) {
+            binding.actvSort.setText(sortText, false)
         }
     }
 
