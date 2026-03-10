@@ -32,5 +32,35 @@ fun mockNotesApi(): List<NoteResponse> = listOf(
         comments = emptyList(),
         tags = listOf("private", "thoughts"),
         type = com.hellotractor.notes.networok.api.notes.models.NoteTypeResponse.PRIVATE
+    ),
+    NoteResponse(
+        id = 4L,
+        title = "Farm Update: North Field",
+        dateCreated = "2024-04-12T08:00:00Z",
+        author = "Daisy",
+        content = "Planted new seeds in the North Field.",
+        comments = listOf("Hope it rains soon!"),
+        tags = listOf("farming", "update"),
+        type = com.hellotractor.notes.networok.api.notes.models.NoteTypeResponse.NORMAL
+    ),
+    NoteResponse(
+        id = 5L,
+        title = "Urgent: Fix Tractor",
+        dateCreated = "2024-05-20T16:45:00Z",
+        author = "Ethan",
+        content = "The main tractor broke down and needs immediate repair.",
+        comments = emptyList(),
+        tags = listOf("repair", "urgent"),
+        type = com.hellotractor.notes.networok.api.notes.models.NoteTypeResponse.IMPORTANT
+    ),
+    NoteResponse(
+        id = 6L,
+        title = "Harvest Time Expected",
+        dateCreated = "2024-06-05T11:20:00Z",
+        author = "Fiona",
+        content = "Expecting harvest to begin around late August.",
+        comments = listOf("Will prep the silos."),
+        tags = listOf("harvest", "planning"),
+        type = com.hellotractor.notes.networok.api.notes.models.NoteTypeResponse.NORMAL
     )
 )

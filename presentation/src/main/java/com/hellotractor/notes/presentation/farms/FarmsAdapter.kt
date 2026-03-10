@@ -29,8 +29,9 @@ class FarmsAdapter : ListAdapter<Note, FarmsAdapter.FarmViewHolder>(FarmDiffCall
             binding.apply {
                 tvFarmTitle.text = note.title
                 tvFarmCategory.text = note.type.name
-                tvFarmAuthor.text = "By ${note.author}"
-                tvFarmDate.text = "Created: ${note.dateCreated}"
+                val displayDate = note.dateCreated.substringBefore("T")
+                tvFarmAuthorDate.text = "${note.author} • $displayDate"
+                tvFarmContent.text = note.content
             }
         }
     }
