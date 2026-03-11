@@ -5,25 +5,25 @@ plugins {
     alias(libs.plugins.ktLint)
     alias(libs.plugins.protobuf)
     alias(libs.plugins.hiltApplication)
-    alias(libs.plugins.google.crashlytics)
-    alias(libs.plugins.android.application)
+    alias(libs.plugins.android.library)
     alias(libs.plugins.jetbrains.kotlin.android)
     alias(libs.plugins.jetbrains.kotlin.parcelize)
     alias(libs.plugins.safe.args.navigation)
-    alias(libs.plugins.google.services)
 }
 
 android {
     namespace = "com.hellotractor.notes.presentation"
-    compileSdk {
-        version = release(36)
-    }
+    compileSdk = 36
 
     defaultConfig {
         minSdk = 24
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         //consumerProguardFiles("consumer-rules.pro")
+    }
+
+    buildFeatures {
+        viewBinding = true
     }
 
     buildTypes {
@@ -48,6 +48,7 @@ android {
 }
 
 dependencies {
+    implementation(project(":domain"))
     implementation(libs.bundles.coroutines)
     implementation(libs.bundles.android)
     implementation(libs.bundles.hilt)
@@ -59,4 +60,7 @@ dependencies {
     implementation(libs.bundles.image.tools)
     implementation(libs.kotlin.extension)
     ksp(libs.hilt.compiler)
+    testImplementation(libs.bundles.unit.test.dependinces)
+    testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.8.0")
+    testImplementation("io.mockk:mockk:1.13.10")
 }

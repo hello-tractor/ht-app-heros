@@ -15,8 +15,9 @@ plugins {
 
 android {
     namespace = "com.hellotractor.android.notes"
-    compileSdk {
-        version = release(36)
+    compileSdk = 36
+    packaging {
+        resources.excludes += "META-INF/versions/9/OSGI-INF/MANIFEST.MF"
     }
 
     defaultConfig {
@@ -74,7 +75,10 @@ dependencies {
     implementation(libs.firebase.auth)
     ksp(libs.hilt.compiler)
 
+    implementation(project(":presentation"))
+    implementation(libs.bundles.navigation)
     implementation(libs.bundles.review)
+    implementation(libs.bundles.maps)
     implementation(libs.bundles.otp)
     implementation(libs.firebase.remote.config)
 

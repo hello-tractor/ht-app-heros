@@ -1,0 +1,47 @@
+--------- beginning of main
+03-11 00:45:52.823 E/InputDispatcher( 6830): channel '5d29e5d com.hellotractor.android.notes/com.hellotractor.android.notes.MainActivity' ~ Channel is unrecoverably broken and will be disposed!
+03-11 00:45:53.401 E/IPCThreadState( 6830): Binder transaction failure. id: 1671571, BR_*: 29189, error: -22 (Invalid argument)
+03-11 00:45:53.464 E/BpTransactionCompletedListener(  483): Failed to transact (-32)
+03-11 00:45:54.063 E/ashmem  (13111): Pinning is deprecated since Android Q. Please use trim or other methods.
+03-11 00:45:55.499 E/FirebaseCrashlytics(13111): Settings request failed.
+03-11 00:45:55.499 E/FirebaseCrashlytics(13111): java.io.FileNotFoundException: https://firebase-settings.crashlytics.com/spi/v2/platforms/android/gmp/1:123456789012:android:1234567890abcdef/settings?instance=1f3e7f97bee09b85d2cd908769c06e900d8bb6f0&build_version=1&display_version=1.0&source=1
+03-11 00:45:55.499 E/FirebaseCrashlytics(13111): 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getInputStream(HttpURLConnectionImpl.java:255)
+03-11 00:45:55.499 E/FirebaseCrashlytics(13111): 	at com.android.okhttp.internal.huc.DelegatingHttpsURLConnection.getInputStream(DelegatingHttpsURLConnection.java:211)
+03-11 00:45:55.499 E/FirebaseCrashlytics(13111): 	at com.android.okhttp.internal.huc.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:30)
+03-11 00:45:55.499 E/FirebaseCrashlytics(13111): 	at com.google.firebase.crashlytics.internal.network.HttpGetRequest.execute(HttpGetRequest.java:84)
+03-11 00:45:55.499 E/FirebaseCrashlytics(13111): 	at com.google.firebase.crashlytics.internal.settings.DefaultSettingsSpiCall.invoke(DefaultSettingsSpiCall.java:114)
+03-11 00:45:55.499 E/FirebaseCrashlytics(13111): 	at com.google.firebase.crashlytics.internal.settings.SettingsController$1.lambda$then$0$com-google-firebase-crashlytics-internal-settings-SettingsController$1(SettingsController.java:204)
+03-11 00:45:55.499 E/FirebaseCrashlytics(13111): 	at com.google.firebase.crashlytics.internal.settings.SettingsController$1$$ExternalSyntheticLambda0.call(D8$$SyntheticClass:0)
+03-11 00:45:55.499 E/FirebaseCrashlytics(13111): 	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+03-11 00:45:55.499 E/FirebaseCrashlytics(13111): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+03-11 00:45:55.499 E/FirebaseCrashlytics(13111): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+03-11 00:45:55.499 E/FirebaseCrashlytics(13111): 	at com.google.firebase.concurrent.CustomThreadFactory.lambda$newThread$0$com-google-firebase-concurrent-CustomThreadFactory(CustomThreadFactory.java:47)
+03-11 00:45:55.499 E/FirebaseCrashlytics(13111): 	at com.google.firebase.concurrent.CustomThreadFactory$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+03-11 00:45:55.499 E/FirebaseCrashlytics(13111): 	at java.lang.Thread.run(Thread.java:1119)
+--------- beginning of system
+03-11 00:45:57.274 E/TaskPersister( 6830): File error accessing recents directory (directory doesn't exist?).
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): Cannot acquire BluetoothActivityEnergyInfo
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): java.util.concurrent.ExecutionException: java.lang.RuntimeException: error: 11
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): 	at java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:372)
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): 	at java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2072)
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): 	at com.android.server.power.stats.BluetoothPowerStatsCollector.collectBluetoothActivityInfo(BluetoothPowerStatsCollector.java:192)
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): 	at com.android.server.power.stats.BluetoothPowerStatsCollector.collectStats(BluetoothPowerStatsCollector.java:155)
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): 	at com.android.server.power.stats.PowerStatsCollector.collectAndDeliverStats(PowerStatsCollector.java:176)
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): 	at com.android.server.power.stats.PowerStatsCollector$$ExternalSyntheticLambda0.run(R8$$SyntheticClass:0)
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): 	at android.os.Handler.handleCallback(Handler.java:995)
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): 	at android.os.Handler.dispatchMessage(Handler.java:103)
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): 	at android.os.Looper.loopOnce(Looper.java:248)
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): 	at android.os.Looper.loop(Looper.java:338)
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): 	at android.os.HandlerThread.run(HandlerThread.java:85)
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): Caused by: java.lang.RuntimeException: error: 11
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): 	at com.android.server.power.stats.BluetoothPowerStatsCollector$1.onBluetoothActivityEnergyInfoError(BluetoothPowerStatsCollector.java:181)
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): 	at android.bluetooth.BluetoothAdapter$OnBluetoothActivityEnergyInfoProxy.lambda$onBluetoothActivityEnergyInfoAvailable$0(BluetoothAdapter.java:1037)
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): 	at android.bluetooth.BluetoothAdapter$OnBluetoothActivityEnergyInfoProxy$$ExternalSyntheticLambda1.run(D8$$SyntheticClass:0)
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): 	at android.bluetooth.BluetoothUtils.lambda$executeFromBinder$0(BluetoothUtils.java:343)
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): 	at android.bluetooth.BluetoothUtils$$ExternalSyntheticLambda1.run(D8$$SyntheticClass:0)
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): 	at com.android.server.SystemServerInitThreadPool$$ExternalSyntheticLambda0.execute(R8$$SyntheticClass:0)
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): 	at android.bluetooth.BluetoothUtils.executeFromBinder(BluetoothUtils.java:343)
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): 	at android.bluetooth.BluetoothAdapter$OnBluetoothActivityEnergyInfoProxy.onBluetoothActivityEnergyInfoAvailable(BluetoothAdapter.java:1035)
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): 	at android.bluetooth.IBluetoothActivityEnergyInfoListener$Stub.onTransact(IBluetoothActivityEnergyInfoListener.java:98)
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): 	at android.os.Binder.execTransactInternal(Binder.java:1426)
+03-11 00:46:05.975 E/BluetoothPowerStatsCollector( 6830): 	at android.os.Binder.execTransact(Binder.java:1365)

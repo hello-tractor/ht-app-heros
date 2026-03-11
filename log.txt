@@ -1,0 +1,604 @@
+--------- beginning of main
+03-11 00:45:52.711  6830  6983 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+03-11 00:45:52.711  6830  6983 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+03-11 00:45:52.711  6830  6983 D InetDiagMessage: Destroyed live tcp sockets for uids={10209} in 3ms
+03-11 00:45:52.711  6830  6983 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+03-11 00:45:52.711  6830  6983 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+03-11 00:45:52.711  6830  6983 D InetDiagMessage: Destroyed live tcp sockets for uids={20209} in 0ms
+--------- beginning of system
+03-11 00:45:52.746  6830  7855 I ActivityManager: Force stopping com.hellotractor.android.notes appid=10216 user=0: from pid 13106
+03-11 00:45:52.757  6830  6983 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+03-11 00:45:52.757  6830  6983 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+03-11 00:45:52.758  6830  6983 D InetDiagMessage: Destroyed live tcp sockets for uids={10216} in 1ms
+03-11 00:45:52.758  6830  6983 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+03-11 00:45:52.759  6830  6983 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+03-11 00:45:52.759  6830  6983 D InetDiagMessage: Destroyed live tcp sockets for uids={20216} in 2ms
+03-11 00:45:52.762  6830  7855 I ActivityManager: Killing 13029:com.hellotractor.android.notes/u0a216 (adj 0): stop com.hellotractor.android.notes due to from pid 13106
+03-11 00:45:52.772  6830  7855 W ActivityTaskManager: Force removing ActivityRecord{111385198 u0 com.hellotractor.android.notes/.MainActivity t31 f}}: app died, no saved state
+03-11 00:45:52.777 10804 10827 V WindowManagerShell: Transition requested (#55): android.os.BinderProxy@1b8a8fe TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=31 effectiveUid=10216 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.hellotractor.android.notes/.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{com.hellotractor.android.notes/com.hellotractor.android.notes.MainActivity} numActivities=0 lastActiveTime=10306646 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@191885f} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=null launchCookies=[android.os.BinderProxy@74f6ae4] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=true lastNonFullscreenBounds=Rect(284, 660 - 796, 1740) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 0, 0) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=undefined}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 55 }
+03-11 00:45:52.796  6830  7027 D BackgroundInstallControlService: Package event received: 0
+03-11 00:45:52.817   483  1032 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+03-11 00:45:52.823  6830  6942 W InputDispatcher: channel '5d29e5d com.hellotractor.android.notes/com.hellotractor.android.notes.MainActivity' ~ Consumer closed input channel or an error occurred.  events=0x9
+03-11 00:45:52.823  6830  6942 E InputDispatcher: channel '5d29e5d com.hellotractor.android.notes/com.hellotractor.android.notes.MainActivity' ~ Channel is unrecoverably broken and will be disposed!
+03-11 00:45:52.824  6830  6942 I WindowManager: WINDOW DIED Window{5d29e5d u0 com.hellotractor.android.notes/com.hellotractor.android.notes.MainActivity}
+03-11 00:45:52.828  6830  7791 I WindowManager: WIN DEATH: Window{5d29e5d u0 com.hellotractor.android.notes/com.hellotractor.android.notes.MainActivity EXITING}
+03-11 00:45:52.834   488   488 I adbd    : Remote process closed the socket (on MSG_PEEK)
+03-11 00:45:52.835  6758  6758 I Zygote  : Process 13029 exited due to signal 9 (Killed)
+03-11 00:45:52.837  6830  6908 I ImeTracker: com.hellotractor.android.notes:2f7c7082: onRequestHide at ORIGIN_SERVER reason HIDE_REMOVE_CLIENT fromUser false
+03-11 00:45:52.837  6830  6908 I ImeTracker: com.hellotractor.android.notes:2f7c7082: onCancelled at PHASE_SERVER_SHOULD_HIDE
+03-11 00:45:52.842  6830  7027 D BackgroundInstallControlService: Package event received: 0
+03-11 00:45:52.842  6830  7027 D BackgroundInstallControlService: Package event received: 0
+03-11 00:45:52.844  6830  6870 I libprocessgroup: Removed cgroup /sys/fs/cgroup/apps/uid_10216/pid_13029
+03-11 00:45:52.847   483   483 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+03-11 00:45:52.882 10804 10827 D WindowManagerShell: setLauncherKeepClearAreaHeight: visible=true, height=527
+03-11 00:45:52.884  7195  7195 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+03-11 00:45:52.911  7195  7195 D BaseDepthController: setSurface:
+03-11 00:45:52.911  7195  7195 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+03-11 00:45:52.911  7195  7195 D BaseDepthController: 	mBaseSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0xfdcc854
+03-11 00:45:52.936  6830  7855 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:52.938  6830  7855 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:52.940  6830  7855 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:52.940  6830  7855 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:52.941  6830  7855 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:52.941  6830  7855 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:52.941  6830  7855 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:52.941  6830  7855 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:52.944  6830  7855 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:52.944  6830  7855 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:52.944  6830  7855 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:52.944  6830  7855 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:52.944  6830  7855 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:52.945  6830  7855 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:52.945  6830  7855 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:52.945  6830  7855 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:52.945  6830  7855 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:52.945  6830  7855 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:52.945  6830  7855 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:52.945  6830  7855 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:52.945  6830  7855 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:52.945  6830  7855 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:52.945  6830  7855 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:52.950  6830  7855 W ProcessStats: Tracking association SourceState{be02068 system/1000 BFgs #5691} whose proc state 4 is better than process ProcessState{a11edc3 com.google.android.ext.services/10212 pkg=com.google.android.ext.services} proc state 14 (7 skipped)
+03-11 00:45:52.974  7195  7195 D StatsLog: LAUNCHER_ONRESUME
+03-11 00:45:52.976  6830  7545 V ActivityManager: Got obituary of 13029:com.hellotractor.android.notes
+03-11 00:45:52.979  6830  6855 W ActivityManager: setHasOverlayUi called on unknown pid: 13029
+03-11 00:45:52.979  6830  6855 V WindowManager: Unknown focus tokens, dropping reportFocusChanged
+03-11 00:45:52.983  7195  7231 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+03-11 00:45:53.003  6830  6852 V WindowManager: Sent Transition (#55) createdAt=03-11 00:45:52.772 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=31 effectiveUid=10216 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.hellotractor.android.notes/.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{com.hellotractor.android.notes/com.hellotractor.android.notes.MainActivity} numActivities=0 lastActiveTime=10306646 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{4e17b1e Task{bca750f #31 type=standard A=10216:com.hellotractor.android.notes}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=null launchCookies=[android.os.BinderProxy@d63a1cc] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=true lastNonFullscreenBounds=Rect(284, 660 - 796, 1740) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 0, 0) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=undefined}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 55 }
+03-11 00:45:53.010 10804 13027 V WindowManagerShell: onTransitionReady(transaction=29334626633901)
+03-11 00:45:53.017 10804 10827 V WindowManagerShell: onTransitionReady (#55) android.os.BinderProxy@1b8a8fe: {id=55 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+03-11 00:45:53.017 10804 10827 V WindowManagerShell:         {m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x7f04b7b sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+03-11 00:45:53.017 10804 10827 V WindowManagerShell:         {m=CLOSE f=NONE leash=Surface(name=Task=31)/@0x471cd98 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+03-11 00:45:53.017 10804 10827 V WindowManagerShell:         {m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{904a4a3 showWhenLocked=false})/@0xca909f1 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0}
+03-11 00:45:53.017 10804 10827 V WindowManagerShell:     ]}
+03-11 00:45:53.019  6830  6852 V WindowManager:     startWCT=WindowContainerTransaction { changes= {} hops= [] errorCallbackToken=null taskFragmentOrganizer=null }
+03-11 00:45:53.019  6830  6852 V WindowManager:     info={id=55 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+03-11 00:45:53.019  6830  6852 V WindowManager:         {WCT{RemoteToken{372b731 Task{c2c021 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x452f123 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+03-11 00:45:53.019  6830  6852 V WindowManager:         {WCT{RemoteToken{4e17b1e Task{bca750f #31 type=standard A=10216:com.hellotractor.android.notes}}} m=CLOSE f=NONE leash=Surface(name=Task=31)/@0x4a36ba0 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+03-11 00:45:53.019  6830  6852 V WindowManager:         {m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{904a4a3 showWhenLocked=false})/@0x447c156 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0}
+03-11 00:45:53.019  6830  6852 V WindowManager:     ]}
+03-11 00:45:53.019 10804 10827 V WindowManagerShell: Playing animation for (#55) android.os.BinderProxy@1b8a8fe@0
+03-11 00:45:53.020 10804 10827 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+03-11 00:45:53.020 10804 10827 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=55 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x7f04b7b sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},{m=CLOSE f=NONE leash=Surface(name=Task=31)/@0x471cd98 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},{m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{904a4a3 showWhenLocked=false})/@0xca909f1 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0}]}
+03-11 00:45:53.020  8129  8129 D CarrierSvcBindHelper: onHandleForceStop: [com.hellotractor.android.notes]
+03-11 00:45:53.021 10804 10827 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=undefined independent=true modes=[CLOSE,TO_BACK] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=null launchCookie=null taskFragmentToken=android.os.BinderProxy@677dac2 windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@9bb70d3, appThread = android.app.IApplicationThread$Stub$Proxy@7618410, debugName = overlayBackTransition }}
+03-11 00:45:53.021 10804 10827 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@f224b09, appThread = android.app.IApplicationThread$Stub$Proxy@66ce10e, debugName = LauncherToDream }}
+03-11 00:45:53.022 10804 10827 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@7c2472f, appThread = android.app.IApplicationThread$Stub$Proxy@cc2d13c, debugName = QuickstepLaunchHome }}
+03-11 00:45:53.022 10804 10827 D RemoteTransitionHandler: Found filterPair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@7c2472f, appThread = android.app.IApplicationThread$Stub$Proxy@cc2d13c, debugName = QuickstepLaunchHome }}
+03-11 00:45:53.022 10804 10827 V WindowManagerShell:  Delegate animation for (#55) to RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@7c2472f, appThread = android.app.IApplicationThread$Stub$Proxy@cc2d13c, debugName = QuickstepLaunchHome }
+03-11 00:45:53.024  8129  8129 D CarrierSvcBindHelper: No carrier app for: 0
+03-11 00:45:53.036 10804 10827 V WindowManagerShell:  animated by com.android.wm.shell.transition.RemoteTransitionHandler@489c528
+03-11 00:45:53.038  6830  6950 I system_server: AssetManager2(0xb40000792610e698) locale list changing from [] to [en-US]
+03-11 00:45:53.044  7195  7195 D StateManager: createAtomicAnimation - fromState: Background, toState: Normal, partial trace:
+03-11 00:45:53.044  7195  7195 D StateManager: 	at com.android.quickstep.util.ScalingWorkspaceRevealAnim.<init>(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:39)
+03-11 00:45:53.044  7195  7195 D StateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:168)
+03-11 00:45:53.044  7195  7195 D StateManager: 	at com.android.launcher3.QuickstepTransitionManager$WallpaperOpenLauncherAnimationRunner.onAnimationStart(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:17)
+03-11 00:45:53.045  7195  7195 D b/311077782: LauncherAnimationRunner.setAnimation
+03-11 00:45:53.050  6830  6950 I system_server: AssetManager2(0xb4000079260ea158) locale list changing from [] to [en-US]
+03-11 00:45:53.052  9449  9556 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+03-11 00:45:53.055  9449  9556 I AiAiEcho: EchoTargets: 
+03-11 00:45:53.055  9449  9556 I AiAiEcho: Filtered by AiAi flag check: 
+03-11 00:45:53.055  9449  9556 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+03-11 00:45:53.055  9449  9556 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+03-11 00:45:53.070  7195  7231 I s.nexuslauncher: AssetManager2(0xb4000079260a9a18) locale list changing from [] to [en-US]
+03-11 00:45:53.080   483   483 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+03-11 00:45:53.084  6830  6949 I ImeTracker: com.google.android.apps.nexuslauncher:ac063059: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+03-11 00:45:53.089  7195  7195 D InsetsController: hide(ime(), fromIme=false)
+03-11 00:45:53.089  7195  7195 I ImeTracker: com.google.android.apps.nexuslauncher:ac063059: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+03-11 00:45:53.093  7891  7891 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043 
+03-11 00:45:53.093  6830  7792 I ImeTracker: system_server:582fd1b6: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+03-11 00:45:53.106  9449  9556 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+03-11 00:45:53.113  6830  6855 I ImeTracker: system_server:582fd1b6: onCancelled at PHASE_SERVER_SHOULD_HIDE
+03-11 00:45:53.129  7891  7891 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+03-11 00:45:53.137  7891  7891 W NotificationCenter: NotificationCenter$NotificationQueue.notifyPendingNotificationsOnExecutor():877 Heavy notify work detected on UI thread: [kig->jnx, kig->fcb, kig->ilu, kig->ijm, kig->imt, kig->lux, kig->ilu, kig->ilu, kig->fef, kig->gkl, kig->ilu, kig->ilu, kig->ilu, kig->ilu, kig->khc, kig->ilu, kig->fro, kig->ilu, kig->ilu, kig->khg, kig->jvb, kig->ilu, kig->ilu, kig->ilu, kig->ilu] takes 30ms
+03-11 00:45:53.141  7891  7891 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=com.google.android.apps.nexuslauncher, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+03-11 00:45:53.155  7195  7195 D SsBaseTemplateCard: No text view can be set up
+03-11 00:45:53.155  7195  7195 D SsBaseTemplateCard: Passed-in item info is null
+03-11 00:45:53.155  7195  7195 D SsBaseTemplateCard: Passed-in item info is null
+03-11 00:45:53.155  7195  7195 D SsBaseTemplateCard: Passed-in item info is null
+03-11 00:45:53.155  7195  7195 I SsBaseTemplateCard: Secondary card pane is null
+03-11 00:45:53.156  7891  7891 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+03-11 00:45:53.158  6830  6862 W PackageConfigPersister: App-specific configuration not found for packageName: com.google.android.apps.nexuslauncher and userId: 0
+03-11 00:45:53.228  6830  7855 W ActivityTaskManager: callingPackage for (uid=2000, pid=13106) has no WPC
+03-11 00:45:53.233  6830  7855 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@c4ef2121 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+03-11 00:45:53.234  6830  7855 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_OVERRIDE
+03-11 00:45:53.235  6830  7855 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_FULLSCREEN_OVERRIDE
+03-11 00:45:53.235  6830  7855 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_RESIZEABLE_ACTIVITY_OVERRIDES
+03-11 00:45:53.235  6830  7855 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_MIN_ASPECT_RATIO_OVERRIDE
+03-11 00:45:53.240  6830  7855 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_ORIENTATION_OVERRIDE
+03-11 00:45:53.261  6830  7855 I ActivityTaskManager: Add Task{bca750f #31 type=standard A=10216:com.hellotractor.android.notes} to hidden list because adding Task{5b719c0 #32 type=standard A=10216:com.hellotractor.android.notes}
+03-11 00:45:53.271   483   507 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+03-11 00:45:53.275 10804 10827 V WindowManagerShell: Transition requested (#56): android.os.BinderProxy@ae7dbe5 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=32 effectiveUid=10216 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.hellotractor.android.notes/.MainActivity } baseActivity=ComponentInfo{com.hellotractor.android.notes/com.hellotractor.android.notes.MainActivity} topActivity=ComponentInfo{com.hellotractor.android.notes/com.hellotractor.android.notes.MainActivity} origActivity=null realActivity=ComponentInfo{com.hellotractor.android.notes/com.hellotractor.android.notes.MainActivity} numActivities=1 lastActiveTime=10315422 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@1d696ba} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{827096b com.hellotractor.android.notes.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(284, 660 - 796, 1740) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2400) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 56 }
+03-11 00:45:53.276 10804 10827 D ShellSplitScreen: logExit: no-op, mLoggerSessionId is null
+03-11 00:45:53.277  6830  7855 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x5 cmp=com.hellotractor.android.notes/.MainActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+03-11 00:45:53.285  7195  7195 W SplitSelectStateCtor: Missing session instanceIds
+03-11 00:45:53.286  7195  7195 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+03-11 00:45:53.292 10804 10827 D WindowManagerShell: setLauncherKeepClearAreaHeight: visible=false, height=527
+03-11 00:45:53.308  6830  6855 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@c4ef2121 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+03-11 00:45:53.344 10804 10814 V WindowManagerShell: onTransitionReady(transaction=29334626633922)
+03-11 00:45:53.346 10804 10827 V WindowManagerShell: onTransitionReady (#56) android.os.BinderProxy@ae7dbe5: {id=56 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+03-11 00:45:53.346 10804 10827 V WindowManagerShell:         {m=OPEN f=NONE leash=Surface(name=Task=32)/@0xa616ce0 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+03-11 00:45:53.346 10804 10827 V WindowManagerShell:         {m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xfe7cb99 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+03-11 00:45:53.346 10804 10827 V WindowManagerShell:         {m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{904a4a3 showWhenLocked=false})/@0x7107e5e sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0}
+03-11 00:45:53.346 10804 10827 V WindowManagerShell:     ]}
+03-11 00:45:53.346 10804 10827 V WindowManagerShell: Transition (#56) android.os.BinderProxy@ae7dbe5@0 ready while (#55) android.os.BinderProxy@1b8a8fe@0 is still animating. Notify the animating transition in case they can be merged
+03-11 00:45:53.350 10804 10827 V WindowManagerShell:    Merge into remote: RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@7c2472f, appThread = android.app.IApplicationThread$Stub$Proxy@cc2d13c, debugName = QuickstepLaunchHome }
+03-11 00:45:53.350  6830  6855 W ActivityManager: Slow operation: 72ms so far, now at startProcess: done starting proc!
+03-11 00:45:53.352  6830  6852 V WindowManager: Sent Transition (#56) createdAt=03-11 00:45:53.235 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=32 effectiveUid=10216 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.hellotractor.android.notes/.MainActivity } baseActivity=ComponentInfo{com.hellotractor.android.notes/com.hellotractor.android.notes.MainActivity} topActivity=ComponentInfo{com.hellotractor.android.notes/com.hellotractor.android.notes.MainActivity} origActivity=null realActivity=ComponentInfo{com.hellotractor.android.notes/com.hellotractor.android.notes.MainActivity} numActivities=1 lastActiveTime=10315422 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{7ccb284 Task{5b719c0 #32 type=standard A=10216:com.hellotractor.android.notes}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{6a46a6d com.hellotractor.android.notes.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(284, 660 - 796, 1740) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2400) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 56 }
+03-11 00:45:53.353  6830  6852 V WindowManager:     startWCT=WindowContainerTransaction { changes= {} hops= [] errorCallbackToken=null taskFragmentOrganizer=null }
+03-11 00:45:53.353  6830  6852 V WindowManager:     info={id=56 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+03-11 00:45:53.353  6830  6852 V WindowManager:         {WCT{RemoteToken{7ccb284 Task{5b719c0 #32 type=standard A=10216:com.hellotractor.android.notes}}} m=OPEN f=NONE leash=Surface(name=Task=32)/@0x3e660d8 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+03-11 00:45:53.353  6830  6852 V WindowManager:         {WCT{RemoteToken{372b731 Task{c2c021 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x452f123 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+03-11 00:45:53.353  6830  6852 V WindowManager:         {m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{904a4a3 showWhenLocked=false})/@0x447c156 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0}
+03-11 00:45:53.353  6830  6852 V WindowManager:     ]}
+03-11 00:45:53.366 10804 10827 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#55) android.os.BinderProxy@1b8a8fe@0
+03-11 00:45:53.377  6758  6758 D Zygote  : Forked child process 13111
+03-11 00:45:53.377  6830  6869 W ActivityManager: Slow operation: 70ms so far, now at startProcess: returned from zygote!
+03-11 00:45:53.379  6830  6869 W ActivityManager: Slow operation: 71ms so far, now at startProcess: done updating battery stats
+03-11 00:45:53.379  6830  6869 W ActivityManager: Slow operation: 71ms so far, now at startProcess: building log message
+03-11 00:45:53.379  6830  6869 I ActivityManager: Start proc 13111:com.hellotractor.android.notes/u0a216 for next-top-activity {com.hellotractor.android.notes/com.hellotractor.android.notes.MainActivity}
+03-11 00:45:53.379  6830  6869 W ActivityManager: Slow operation: 71ms so far, now at startProcess: starting to update pids map
+03-11 00:45:53.389 13111 13111 I r.android.notes: Late-enabling -Xcheck:jni
+03-11 00:45:53.401  6830  7815 E IPCThreadState: Binder transaction failure. id: 1671571, BR_*: 29189, error: -22 (Invalid argument)
+03-11 00:45:53.401  6830  7815 W ActivityManager: pid 6830 system sent binder code 7 with flags 1 to frozen apps and got error -32
+03-11 00:45:53.402  6830  6852 V WindowManager: Finish Transition (#55): created at 03-11 00:45:52.772 collect-started=0.13ms request-sent=0.545ms started=68.821ms ready=113.211ms sent=221.139ms commit=43.411ms finished=628.825ms
+03-11 00:45:53.405  6830  7815 W WindowManager: Exception thrown during dispatchAppVisibility Window{5d29e5d u0 com.hellotractor.android.notes/com.hellotractor.android.notes.MainActivity EXITING}
+03-11 00:45:53.405  6830  7815 W WindowManager: android.os.DeadObjectException
+03-11 00:45:53.405  6830  7815 W WindowManager: 	at android.os.BinderProxy.transactNative(Native Method)
+03-11 00:45:53.405  6830  7815 W WindowManager: 	at android.os.BinderProxy.transact(BinderProxy.java:592)
+03-11 00:45:53.405  6830  7815 W WindowManager: 	at android.view.IWindow$Stub$Proxy.dispatchAppVisibility(IWindow.java:557)
+03-11 00:45:53.405  6830  7815 W WindowManager: 	at com.android.server.wm.WindowState.sendAppVisibilityToClients(WindowState.java:3151)
+03-11 00:45:53.405  6830  7815 W WindowManager: 	at com.android.server.wm.WindowContainer.sendAppVisibilityToClients(WindowContainer.java:1311)
+03-11 00:45:53.405  6830  7815 W WindowManager: 	at com.android.server.wm.WindowToken.setClientVisible(WindowToken.java:389)
+03-11 00:45:53.405  6830  7815 W WindowManager: 	at com.android.server.wm.ActivityRecord.setClientVisible(ActivityRecord.java:6650)
+03-11 00:45:53.405  6830  7815 W WindowManager: 	at com.android.server.wm.ActivityRecord.commitVisibility(ActivityRecord.java:5561)
+03-11 00:45:53.405  6830  7815 W WindowManager: 	at com.android.server.wm.Transition.finishTransition(Transition.java:1391)
+03-11 00:45:53.405  6830  7815 W WindowManager: 	at com.android.server.wm.TransitionController.finishTransition(TransitionController.java:1029)
+03-11 00:45:53.405  6830  7815 W WindowManager: 	at com.android.server.wm.WindowOrganizerController.finishTransition(WindowOrganizerController.java:496)
+03-11 00:45:53.405  6830  7815 W WindowManager: 	at android.window.IWindowOrganizerController$Stub.onTransact(IWindowOrganizerController.java:261)
+03-11 00:45:53.405  6830  7815 W WindowManager: 	at com.android.server.wm.WindowOrganizerController.onTransact(WindowOrganizerController.java:223)
+03-11 00:45:53.405  6830  7815 W WindowManager: 	at android.os.Binder.execTransactInternal(Binder.java:1426)
+03-11 00:45:53.405  6830  7815 W WindowManager: 	at android.os.Binder.execTransact(Binder.java:1365)
+03-11 00:45:53.405  6830  7815 W Process : Unable to open /proc/13029/status
+03-11 00:45:53.406  6761  6761 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:53.409  6830  6869 I ActivityManager: ProcessObserver broadcast disabled
+03-11 00:45:53.409  6830  6869 W ActivityManager: Slow operation: 101ms so far, now at startProcess: done updating pids map
+03-11 00:45:53.419 10804 10827 V WindowManagerShell: Playing animation for (#56) android.os.BinderProxy@ae7dbe5@0
+03-11 00:45:53.419 10804 10827 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+03-11 00:45:53.419 10804 10827 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=56 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=NONE leash=Surface(name=Task=32)/@0xa616ce0 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},{m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xfe7cb99 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},{m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{904a4a3 showWhenLocked=false})/@0x7107e5e sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0}]}
+03-11 00:45:53.420 10804 10827 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=undefined independent=true modes=[CLOSE,TO_BACK] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=null launchCookie=null taskFragmentToken=android.os.BinderProxy@677dac2 windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@9bb70d3, appThread = android.app.IApplicationThread$Stub$Proxy@7618410, debugName = overlayBackTransition }}
+03-11 00:45:53.420 10804 10827 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@f224b09, appThread = android.app.IApplicationThread$Stub$Proxy@66ce10e, debugName = LauncherToDream }}
+03-11 00:45:53.420 10804 10827 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@7c2472f, appThread = android.app.IApplicationThread$Stub$Proxy@cc2d13c, debugName = QuickstepLaunchHome }}
+03-11 00:45:53.420 10804 10827 V WindowManagerShell:  Delegate animation for (#56) to null
+03-11 00:45:53.420 10804 10827 V WindowManagerShell: start default transition animation, info = {id=56 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=NONE leash=Surface(name=Task=32)/@0xa616ce0 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},{m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xfe7cb99 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},{m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{904a4a3 showWhenLocked=false})/@0x7107e5e sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0}]}
+03-11 00:45:53.420 10804 10827 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@6608855 animAttr=0x13 type=OPEN isEntrance=false
+03-11 00:45:53.428  6830  7027 D BackgroundInstallControlService: Package event received: 0
+03-11 00:45:53.438 13111 13111 I r.android.notes: Using CollectorTypeCMC GC.
+03-11 00:45:53.443 10804 10827 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@341235b animAttr=0x12 type=OPEN isEntrance=true
+03-11 00:45:53.449   488   504 I adbd    : jdwp connection from 13111
+03-11 00:45:53.459 10804 10827 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@a4f153f
+03-11 00:45:53.461  6830  6942 I InputDispatcher: No new touched window at (916.0, 639.9) in display 0
+03-11 00:45:53.464   483   483 E BpTransactionCompletedListener: Failed to transact (-32)
+03-11 00:45:53.495  7195  7195 D RecentsView: onTaskRemoved: 31, not handling task stack changes
+03-11 00:45:53.496  7195  7195 D RecentsView: onTaskRemoved: 31, not handling task stack changes
+03-11 00:45:53.506 10804 10827 V WindowManagerShell: Transition requested (#57): android.os.BinderProxy@b5c9ba4 TransitionRequestInfo { type = OPEN, triggerTask = null, pipChange = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@2b26d0d, appThread = null, debugName = TaskFragmentComponent }, displayChange = null, flags = 0, debugId = 57 }
+03-11 00:45:53.507   483   507 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+03-11 00:45:53.509 10804 10827 V WindowManagerShell: RemoteTransition directly requested for (#57) android.os.BinderProxy@b5c9ba4: RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@2b26d0d, appThread = null, debugName = TaskFragmentComponent }
+03-11 00:45:53.509 10804 10827 V WindowManagerShell: Transition (#57): request handled by DefaultMixedHandler
+03-11 00:45:53.510  6830  6852 V WindowManager: Sent Transition (#57) createdAt=03-11 00:45:53.473 via request=TransitionRequestInfo { type = OPEN, triggerTask = null, pipChange = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@f41c8dd, appThread = null, debugName = TaskFragmentComponent }, displayChange = null, flags = 0, debugId = 57 }
+03-11 00:45:53.510  6830  6852 V WindowManager:     startWCT=WindowContainerTransaction { changes= {} hops= [] errorCallbackToken=null taskFragmentOrganizer=null }
+03-11 00:45:53.510  6830  6852 V WindowManager:     info={id=57 t=OPEN f=0x0 trk=0 r=[] c=[]}
+03-11 00:45:53.511 10804 10893 V WindowManagerShell: onTransitionReady(transaction=29334626633930)
+03-11 00:45:53.511 10804 10827 V WindowManagerShell: onTransitionReady (#57) android.os.BinderProxy@b5c9ba4: {id=57 t=OPEN f=0x0 trk=0 r=[] c=[]}
+03-11 00:45:53.511 10804 10827 V WindowManagerShell: No transition roots in (#57) android.os.BinderProxy@b5c9ba4@0 so abort
+03-11 00:45:53.511 10804 10827 V WindowManagerShell: Transition was merged: (#57) android.os.BinderProxy@b5c9ba4@0 into (#56) android.os.BinderProxy@ae7dbe5@0
+03-11 00:45:53.526 13111 13111 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+03-11 00:45:53.540 10804 10827 V WindowManagerShell: Transition requested (#58): android.os.BinderProxy@84094c2 TransitionRequestInfo { type = CLOSE, triggerTask = null, pipChange = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@dea2d3, appThread = null, debugName = TaskFragmentComponent }, displayChange = null, flags = 0, debugId = 58 }
+03-11 00:45:53.541 10804 10827 V WindowManagerShell: RemoteTransition directly requested for (#58) android.os.BinderProxy@84094c2: RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@dea2d3, appThread = null, debugName = TaskFragmentComponent }
+03-11 00:45:53.541 10804 10827 V WindowManagerShell: Transition (#58): request handled by RemoteTransitionHandler
+03-11 00:45:53.541 10804 10814 V WindowManagerShell: onTransitionReady(transaction=29334626633934)
+03-11 00:45:53.541  6830  6852 V WindowManager: Sent Transition (#58) createdAt=03-11 00:45:53.539 via request=TransitionRequestInfo { type = CLOSE, triggerTask = null, pipChange = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@2240c52, appThread = null, debugName = TaskFragmentComponent }, displayChange = null, flags = 0, debugId = 58 }
+03-11 00:45:53.541  6830  6852 V WindowManager:     startWCT=WindowContainerTransaction { changes= {} hops= [] errorCallbackToken=null taskFragmentOrganizer=null }
+03-11 00:45:53.541  6830  6852 V WindowManager:     info={id=58 t=CLOSE f=0x0 trk=0 r=[] c=[]}
+03-11 00:45:53.541 10804 10827 V WindowManagerShell: onTransitionReady (#58) android.os.BinderProxy@84094c2: {id=58 t=CLOSE f=0x0 trk=0 r=[] c=[]}
+03-11 00:45:53.541 10804 10827 V WindowManagerShell: No transition roots in (#58) android.os.BinderProxy@84094c2@0 so abort
+03-11 00:45:53.544 10804 10827 V WindowManagerShell: Transition was merged: (#58) android.os.BinderProxy@84094c2@0 into (#56) android.os.BinderProxy@ae7dbe5@0
+03-11 00:45:53.552   483   507 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+03-11 00:45:53.561  6830  7027 D BackgroundInstallControlService: Package event received: 0
+03-11 00:45:53.574 13111 13111 D nativeloader: Load libstats_jni.so using APEX ns com_android_os_statsd for caller /apex/com.android.os.statsd/javalib/framework-statsd.jar: ok
+03-11 00:45:53.595 13111 13111 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/org.apache.http.legacy.jar
+03-11 00:45:53.595 13111 13111 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+03-11 00:45:53.595 13111 13111 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+03-11 00:45:53.751 10804 10827 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#56) android.os.BinderProxy@ae7dbe5@0
+03-11 00:45:53.756  6830  6852 V WindowManager: Finish Transition (#56): created at 03-11 00:45:53.235 collect-started=0.016ms request-sent=26.889ms started=43.825ms ready=92.927ms sent=108.158ms commit=123.779ms finished=516.278ms
+03-11 00:45:53.757  6830  6852 V WindowManager: Finish Transition (#57): created at 03-11 00:45:53.473 collect-started=0.02ms request-sent=1.668ms started=35.979ms ready=35.97ms sent=36.352ms finished=283.085ms
+03-11 00:45:53.757  6830  6852 V WindowManager: Finish Transition (#58): created at 03-11 00:45:53.539 collect-started=0.015ms request-sent=1.488ms started=1.934ms ready=1.928ms sent=2.181ms finished=218.045ms
+03-11 00:45:53.757 10804 10827 V WindowManagerShell: Track 0 became idle
+03-11 00:45:53.757 10804 10827 V WindowManagerShell: All active transition animations finished
+03-11 00:45:53.766  7195  7195 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+03-11 00:45:53.766  7195  7195 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+03-11 00:45:53.942 13111 13111 D nativeloader: Configuring clns-9 for other apk /data/app/~~3-7W0gbNRqc7KIuv901vpQ==/com.hellotractor.android.notes-MffN8LsvmeKnwrbGIv3T6w==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~3-7W0gbNRqc7KIuv901vpQ==/com.hellotractor.android.notes-MffN8LsvmeKnwrbGIv3T6w==/lib/arm64:/data/app/~~3-7W0gbNRqc7KIuv901vpQ==/com.hellotractor.android.notes-MffN8LsvmeKnwrbGIv3T6w==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.hellotractor.android.notes
+03-11 00:45:53.946 13111 13111 I r.android.notes: AssetManager2(0xb40000792608d1d8) locale list changing from [] to [en-US]
+03-11 00:45:53.949 13111 13111 V GraphicsEnvironment: Currently set values for:
+03-11 00:45:53.949 13111 13111 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+03-11 00:45:53.949 13111 13111 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+03-11 00:45:53.949 13111 13111 V GraphicsEnvironment: com.hellotractor.android.notes is not listed in per-application setting
+03-11 00:45:53.949 13111 13111 V GraphicsEnvironment: ANGLE allowlist from config: com.dreamgames.royalmatch com.dts.freefiremax com.dxx.firenow com.gramgames.mergedragons com.ludo.king com.mojang.minecraftpe com.my.defense com.nintendo.zaka com.os.airforce com.playrix.fishdomdd.gplay io.teslatech.callbreak jp.konami.prospia net.peakgames.toonblast
+03-11 00:45:53.949 13111 13111 V GraphicsEnvironment: com.hellotractor.android.notes is not listed in ANGLE allowlist or settings, returning default
+03-11 00:45:53.949 13111 13111 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+03-11 00:45:53.964 13111 13111 D SessionsDependencies: Dependency to CRASHLYTICS added.
+03-11 00:45:53.967 13111 13111 I FirebaseApp: Device unlocked: initializing all Firebase APIs for app [DEFAULT]
+03-11 00:45:53.975 13111 13111 I FirebaseCrashlytics: Initializing Firebase Crashlytics 19.4.4 for com.hellotractor.android.notes
+03-11 00:45:54.003 13111 13111 D SessionsDependencies: Subscriber CRASHLYTICS registered.
+03-11 00:45:54.010 13111 13129 W FirebaseCrashlytics: Error getting Firebase installation id.
+03-11 00:45:54.010 13111 13129 W FirebaseCrashlytics: java.lang.IllegalArgumentException: Please set a valid API key. A Firebase API key is required to communicate with Firebase server APIs: It authenticates your project with Google.Please refer to https://firebase.google.com/support/privacy/init-options.
+03-11 00:45:54.010 13111 13129 W FirebaseCrashlytics: 	at com.google.android.gms.common.internal.Preconditions.checkArgument(com.google.android.gms:play-services-basement@@18.3.0:2)
+03-11 00:45:54.010 13111 13129 W FirebaseCrashlytics: 	at com.google.firebase.installations.FirebaseInstallations.preConditionChecks(FirebaseInstallations.java:179)
+03-11 00:45:54.010 13111 13129 W FirebaseCrashlytics: 	at com.google.firebase.installations.FirebaseInstallations.getId(FirebaseInstallations.java:236)
+03-11 00:45:54.010 13111 13129 W FirebaseCrashlytics: 	at com.google.firebase.crashlytics.internal.common.IdManager.fetchTrueFid(IdManager.java:200)
+03-11 00:45:54.010 13111 13129 W FirebaseCrashlytics: 	at com.google.firebase.crashlytics.internal.common.IdManager.getInstallIds(IdManager.java:120)
+03-11 00:45:54.010 13111 13129 W FirebaseCrashlytics: 	at com.google.firebase.crashlytics.internal.settings.DefaultSettingsSpiCall.applyHeadersTo(DefaultSettingsSpiCall.java:187)
+03-11 00:45:54.010 13111 13129 W FirebaseCrashlytics: 	at com.google.firebase.crashlytics.internal.settings.DefaultSettingsSpiCall.invoke(DefaultSettingsSpiCall.java:109)
+03-11 00:45:54.010 13111 13129 W FirebaseCrashlytics: 	at com.google.firebase.crashlytics.internal.settings.SettingsController$1.lambda$then$0$com-google-firebase-crashlytics-internal-settings-SettingsController$1(SettingsController.java:204)
+03-11 00:45:54.010 13111 13129 W FirebaseCrashlytics: 	at com.google.firebase.crashlytics.internal.settings.SettingsController$1$$ExternalSyntheticLambda0.call(D8$$SyntheticClass:0)
+03-11 00:45:54.010 13111 13129 W FirebaseCrashlytics: 	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+03-11 00:45:54.010 13111 13129 W FirebaseCrashlytics: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+03-11 00:45:54.010 13111 13129 W FirebaseCrashlytics: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+03-11 00:45:54.010 13111 13129 W FirebaseCrashlytics: 	at com.google.firebase.concurrent.CustomThreadFactory.lambda$newThread$0$com-google-firebase-concurrent-CustomThreadFactory(CustomThreadFactory.java:47)
+03-11 00:45:54.010 13111 13129 W FirebaseCrashlytics: 	at com.google.firebase.concurrent.CustomThreadFactory$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+03-11 00:45:54.010 13111 13129 W FirebaseCrashlytics: 	at java.lang.Thread.run(Thread.java:1119)
+03-11 00:45:54.044 13111 13111 D FirebaseSessions: Initializing Firebase Sessions SDK.
+03-11 00:45:54.045  6830  7815 D FileUtils: Rounded bytes from 2070859776 to 4000000000
+03-11 00:45:54.046  7195  7195 D ScalingWorkspaceRevealAnim: alpha of workspace at the end of animation: 1.0
+03-11 00:45:54.060 13111 13111 I FirebaseInitProvider: FirebaseApp initialization successful
+03-11 00:45:54.063 13111 13133 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+03-11 00:45:54.070 13111 13111 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+03-11 00:45:54.079 13111 13111 D WM-PackageManagerHelper: Skipping component enablement for androidx.work.impl.background.systemjob.SystemJobService
+03-11 00:45:54.079 13111 13111 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+03-11 00:45:54.088 13111 13140 D WM-ForceStopRunnable: The default process name was not specified.
+03-11 00:45:54.088 13111 13140 D WM-ForceStopRunnable: Performing cleanup operations.
+03-11 00:45:54.095  6830  6862 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ENABLE_FAKE_FOCUS
+03-11 00:45:54.101 13111 13111 I r.android.notes: AssetManager2(0xb400007926095b58) locale list changing from [] to [en-US]
+03-11 00:45:54.104 13111 13141 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+03-11 00:45:54.109  6830  7027 D BackgroundInstallControlService: Package event received: 0
+03-11 00:45:54.109  6830  7027 D BackgroundInstallControlService: Package event received: 0
+03-11 00:45:54.113 13111 13111 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+03-11 00:45:54.113 13111 13111 I r.android.notes: AssetManager2(0xb4000079260967d8) locale list changing from [] to [en-US]
+03-11 00:45:54.125 13111 13111 D CompatChangeReporter: Compat change id reported: 377864165; UID 10216; state: ENABLED
+03-11 00:45:54.128 13111 13111 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+03-11 00:45:54.134 13111 13111 I r.android.notes: hiddenapi: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/appcompat/widget/ViewUtils; (domain=app) using reflection: allowed
+03-11 00:45:54.183 13111 13141 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+03-11 00:45:54.183 13111 13141 I EGL_emulation: Opening libGLESv2_emulation.so
+03-11 00:45:54.190 13111 13141 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+03-11 00:45:54.196 13111 13141 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+03-11 00:45:54.201 13111 13140 D WM-ForceStopRunnable: Application was force-stopped, rescheduling.
+03-11 00:45:54.202 13111 13111 W HWUI    : Unknown dataspace 0
+03-11 00:45:54.204 13111 13134 W r.android.notes: Verification of kotlinx.coroutines.flow.Flow androidx.datastore.preferences.core.PreferenceDataStore.getData() took 141.162ms (49.59 bytecodes/s) (0B arena alloc)
+03-11 00:45:54.220  6830  6862 D CoreBackPreview: Window{6081bb2 u0 com.hellotractor.android.notes/com.hellotractor.android.notes.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@87c8680, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+03-11 00:45:54.290 13111 13140 D WM-PackageManagerHelper: Skipping component enablement for androidx.work.impl.background.systemalarm.RescheduleReceiver
+03-11 00:45:54.306  6830  6852 I ActivityTaskManager: Displayed com.hellotractor.android.notes/.MainActivity for user 0: +1s76ms
+03-11 00:45:54.329  7195  7195 D BaseDepthController: setSurface:
+03-11 00:45:54.329  7195  7195 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+03-11 00:45:54.329  7195  7195 D BaseDepthController: 	mBaseSurface: null
+03-11 00:45:54.329  7195  7195 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+03-11 00:45:54.337  7195  7195 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+03-11 00:45:54.337  7195  7195 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:4)
+03-11 00:45:54.337  7195  7195 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:1)
+03-11 00:45:54.337  7195  7195 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:34)
+03-11 00:45:54.338  7195  7195 D StatsLog: LAUNCHER_ONSTOP
+03-11 00:45:54.340  7195  7857 D OneSearchSuggestProvider: Forcefully shut down the binder channel
+03-11 00:45:54.340  7195 10818 D GmsPlayProvider: Forcefully shut down the binder channel
+03-11 00:45:54.341  7195  7195 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+03-11 00:45:54.341  6830  7027 D BackgroundInstallControlService: Package event received: 0
+03-11 00:45:54.352  6830  6949 I ImeTracker: com.hellotractor.android.notes:f7201f7f: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+03-11 00:45:54.354 13111 13111 D InsetsController: hide(ime(), fromIme=false)
+03-11 00:45:54.354 13111 13111 I ImeTracker: com.hellotractor.android.notes:f7201f7f: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+03-11 00:45:54.357  6830  7845 I ImeTracker: system_server:fdb99627: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+03-11 00:45:54.357  7891  7891 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043 
+03-11 00:45:54.358  7891  7891 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+03-11 00:45:54.358  7891  7891 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=com.hellotractor.android.notes, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+03-11 00:45:54.358  7891  7891 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+03-11 00:45:54.358  6830  7845 W PackageConfigPersister: App-specific configuration not found for packageName: com.hellotractor.android.notes and userId: 0
+03-11 00:45:54.359  6830  6855 I ImeTracker: system_server:fdb99627: onCancelled at PHASE_SERVER_SHOULD_HIDE
+03-11 00:45:54.359 13111 13134 W InstallationId: Error getting authentication token.
+03-11 00:45:54.359 13111 13134 W InstallationId: java.lang.IllegalArgumentException: Please set a valid API key. A Firebase API key is required to communicate with Firebase server APIs: It authenticates your project with Google.Please refer to https://firebase.google.com/support/privacy/init-options.
+03-11 00:45:54.359 13111 13134 W InstallationId: 	at com.google.android.gms.common.internal.Preconditions.checkArgument(com.google.android.gms:play-services-basement@@18.3.0:2)
+03-11 00:45:54.359 13111 13134 W InstallationId: 	at com.google.firebase.installations.FirebaseInstallations.preConditionChecks(FirebaseInstallations.java:179)
+03-11 00:45:54.359 13111 13134 W InstallationId: 	at com.google.firebase.installations.FirebaseInstallations.getToken(FirebaseInstallations.java:260)
+03-11 00:45:54.359 13111 13134 W InstallationId: 	at com.google.firebase.sessions.InstallationId$Companion.create(InstallationId.kt:32)
+03-11 00:45:54.359 13111 13134 W InstallationId: 	at com.google.firebase.sessions.settings.RemoteSettings.updateSettings(RemoteSettings.kt:83)
+03-11 00:45:54.359 13111 13134 W InstallationId: 	at com.google.firebase.sessions.settings.SessionsSettings.updateSettings(SessionsSettings.kt:99)
+03-11 00:45:54.359 13111 13134 W InstallationId: 	at com.google.firebase.sessions.FirebaseSessions$1.invokeSuspend(FirebaseSessions.kt:55)
+03-11 00:45:54.359 13111 13134 W InstallationId: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+03-11 00:45:54.359 13111 13134 W InstallationId: 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+03-11 00:45:54.359 13111 13134 W InstallationId: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+03-11 00:45:54.359 13111 13134 W InstallationId: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+03-11 00:45:54.359 13111 13134 W InstallationId: 	at com.google.firebase.concurrent.CustomThreadFactory.lambda$newThread$0$com-google-firebase-concurrent-CustomThreadFactory(CustomThreadFactory.java:47)
+03-11 00:45:54.359 13111 13134 W InstallationId: 	at com.google.firebase.concurrent.CustomThreadFactory$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+03-11 00:45:54.359 13111 13134 W InstallationId: 	at java.lang.Thread.run(Thread.java:1119)
+03-11 00:45:54.362 13111 13134 W InstallationId: Error getting Firebase installation id .
+03-11 00:45:54.362 13111 13134 W InstallationId: java.lang.IllegalArgumentException: Please set a valid API key. A Firebase API key is required to communicate with Firebase server APIs: It authenticates your project with Google.Please refer to https://firebase.google.com/support/privacy/init-options.
+03-11 00:45:54.362 13111 13134 W InstallationId: 	at com.google.android.gms.common.internal.Preconditions.checkArgument(com.google.android.gms:play-services-basement@@18.3.0:2)
+03-11 00:45:54.362 13111 13134 W InstallationId: 	at com.google.firebase.installations.FirebaseInstallations.preConditionChecks(FirebaseInstallations.java:179)
+03-11 00:45:54.362 13111 13134 W InstallationId: 	at com.google.firebase.installations.FirebaseInstallations.getId(FirebaseInstallations.java:236)
+03-11 00:45:54.362 13111 13134 W InstallationId: 	at com.google.firebase.sessions.InstallationId$Companion.create(InstallationId.kt:40)
+03-11 00:45:54.362 13111 13134 W InstallationId: 	at com.google.firebase.sessions.settings.RemoteSettings.updateSettings(RemoteSettings.kt:83)
+03-11 00:45:54.362 13111 13134 W InstallationId: 	at com.google.firebase.sessions.settings.SessionsSettings.updateSettings(SessionsSettings.kt:99)
+03-11 00:45:54.362 13111 13134 W InstallationId: 	at com.google.firebase.sessions.FirebaseSessions$1.invokeSuspend(FirebaseSessions.kt:55)
+03-11 00:45:54.362 13111 13134 W InstallationId: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+03-11 00:45:54.362 13111 13134 W InstallationId: 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+03-11 00:45:54.362 13111 13134 W InstallationId: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+03-11 00:45:54.362 13111 13134 W InstallationId: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+03-11 00:45:54.362 13111 13134 W InstallationId: 	at com.google.firebase.concurrent.CustomThreadFactory.lambda$newThread$0$com-google-firebase-concurrent-CustomThreadFactory(CustomThreadFactory.java:47)
+03-11 00:45:54.362 13111 13134 W InstallationId: 	at com.google.firebase.concurrent.CustomThreadFactory$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+03-11 00:45:54.362 13111 13134 W InstallationId: 	at java.lang.Thread.run(Thread.java:1119)
+03-11 00:45:54.369 13111 13134 W SessionConfigFetcher: Error getting Firebase Installation ID. Skipping this Session Event.
+03-11 00:45:54.369 13111 13134 D LifecycleServiceBinder: Binding service to application.
+03-11 00:45:54.376 13111 13139 I FirebaseCrashlytics: Saved version control info
+03-11 00:45:54.379 13111 13111 D SessionLifecycleService: Service created on process 13111
+03-11 00:45:54.379 13111 13111 D SessionLifecycleService: Service bound to new client on process 13111
+03-11 00:45:54.383 13111 13111 D SessionLifecycleClient: Connected to SessionLifecycleService. Queue size 0
+03-11 00:45:54.387 13111 13154 D SessionLifecycleService: App has not yet foregrounded. Using previously stored session.
+03-11 00:45:54.389 13111 13154 D SessionLifecycleService: Client android.os.Messenger@1b32309 bound at 10316539. Clients: 1
+03-11 00:45:54.428 13111 13135 D SessionLifecycleClient: Sending lifecycle 1 to service
+03-11 00:45:54.429 13111 13154 D SessionLifecycleService: Activity foregrounding at 10316589.
+03-11 00:45:54.429 13111 13154 D SessionLifecycleService: Cold start detected.
+03-11 00:45:54.436 13111 13154 D SessionLifecycleService: Generated new session.
+03-11 00:45:54.436 13111 13154 D SessionLifecycleService: Broadcasting new session
+03-11 00:45:54.438 13111 13111 D SessionLifecycleClient: Session update received.
+03-11 00:45:54.442 13111 13139 D SessionFirelogPublisher: Data Collection is enabled for at least one Subscriber
+03-11 00:45:54.443 13111 13139 W InstallationId: Error getting authentication token.
+03-11 00:45:54.443 13111 13139 W InstallationId: java.lang.IllegalArgumentException: Please set a valid API key. A Firebase API key is required to communicate with Firebase server APIs: It authenticates your project with Google.Please refer to https://firebase.google.com/support/privacy/init-options.
+03-11 00:45:54.443 13111 13139 W InstallationId: 	at com.google.android.gms.common.internal.Preconditions.checkArgument(com.google.android.gms:play-services-basement@@18.3.0:2)
+03-11 00:45:54.443 13111 13139 W InstallationId: 	at com.google.firebase.installations.FirebaseInstallations.preConditionChecks(FirebaseInstallations.java:179)
+03-11 00:45:54.443 13111 13139 W InstallationId: 	at com.google.firebase.installations.FirebaseInstallations.getToken(FirebaseInstallations.java:260)
+03-11 00:45:54.443 13111 13139 W InstallationId: 	at com.google.firebase.sessions.InstallationId$Companion.create(InstallationId.kt:32)
+03-11 00:45:54.443 13111 13139 W InstallationId: 	at com.google.firebase.sessions.settings.RemoteSettings.updateSettings(RemoteSettings.kt:83)
+03-11 00:45:54.443 13111 13139 W InstallationId: 	at com.google.firebase.sessions.settings.SessionsSettings.updateSettings(SessionsSettings.kt:99)
+03-11 00:45:54.443 13111 13139 W InstallationId: 	at com.google.firebase.sessions.SessionFirelogPublisherImpl.shouldLogSession(SessionFirelogPublisher.kt:100)
+03-11 00:45:54.443 13111 13139 W InstallationId: 	at com.google.firebase.sessions.SessionFirelogPublisherImpl.access$shouldLogSession(SessionFirelogPublisher.kt:50)
+03-11 00:45:54.443 13111 13139 W InstallationId: 	at com.google.firebase.sessions.SessionFirelogPublisherImpl$logSession$1.invokeSuspend(SessionFirelogPublisher.kt:69)
+03-11 00:45:54.443 13111 13139 W InstallationId: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+03-11 00:45:54.443 13111 13139 W InstallationId: 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+03-11 00:45:54.443 13111 13139 W InstallationId: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+03-11 00:45:54.443 13111 13139 W InstallationId: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+03-11 00:45:54.443 13111 13139 W InstallationId: 	at com.google.firebase.concurrent.CustomThreadFactory.lambda$newThread$0$com-google-firebase-concurrent-CustomThreadFactory(CustomThreadFactory.java:47)
+03-11 00:45:54.443 13111 13139 W InstallationId: 	at com.google.firebase.concurrent.CustomThreadFactory$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+03-11 00:45:54.443 13111 13139 W InstallationId: 	at java.lang.Thread.run(Thread.java:1119)
+03-11 00:45:54.445 13111 13139 W InstallationId: Error getting Firebase installation id .
+03-11 00:45:54.445 13111 13139 W InstallationId: java.lang.IllegalArgumentException: Please set a valid API key. A Firebase API key is required to communicate with Firebase server APIs: It authenticates your project with Google.Please refer to https://firebase.google.com/support/privacy/init-options.
+03-11 00:45:54.445 13111 13139 W InstallationId: 	at com.google.android.gms.common.internal.Preconditions.checkArgument(com.google.android.gms:play-services-basement@@18.3.0:2)
+03-11 00:45:54.445 13111 13139 W InstallationId: 	at com.google.firebase.installations.FirebaseInstallations.preConditionChecks(FirebaseInstallations.java:179)
+03-11 00:45:54.445 13111 13139 W InstallationId: 	at com.google.firebase.installations.FirebaseInstallations.getId(FirebaseInstallations.java:236)
+03-11 00:45:54.445 13111 13139 W InstallationId: 	at com.google.firebase.sessions.InstallationId$Companion.create(InstallationId.kt:40)
+03-11 00:45:54.445 13111 13139 W InstallationId: 	at com.google.firebase.sessions.settings.RemoteSettings.updateSettings(RemoteSettings.kt:83)
+03-11 00:45:54.445 13111 13139 W InstallationId: 	at com.google.firebase.sessions.settings.SessionsSettings.updateSettings(SessionsSettings.kt:99)
+03-11 00:45:54.445 13111 13139 W InstallationId: 	at com.google.firebase.sessions.SessionFirelogPublisherImpl.shouldLogSession(SessionFirelogPublisher.kt:100)
+03-11 00:45:54.445 13111 13139 W InstallationId: 	at com.google.firebase.sessions.SessionFirelogPublisherImpl.access$shouldLogSession(SessionFirelogPublisher.kt:50)
+03-11 00:45:54.445 13111 13139 W InstallationId: 	at com.google.firebase.sessions.SessionFirelogPublisherImpl$logSession$1.invokeSuspend(SessionFirelogPublisher.kt:69)
+03-11 00:45:54.445 13111 13139 W InstallationId: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+03-11 00:45:54.445 13111 13139 W InstallationId: 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+03-11 00:45:54.445 13111 13139 W InstallationId: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+03-11 00:45:54.445 13111 13139 W InstallationId: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+03-11 00:45:54.445 13111 13139 W InstallationId: 	at com.google.firebase.concurrent.CustomThreadFactory.lambda$newThread$0$com-google-firebase-concurrent-CustomThreadFactory(CustomThreadFactory.java:47)
+03-11 00:45:54.445 13111 13139 W InstallationId: 	at com.google.firebase.concurrent.CustomThreadFactory$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+03-11 00:45:54.445 13111 13139 W InstallationId: 	at java.lang.Thread.run(Thread.java:1119)
+03-11 00:45:54.453 13111 13139 W SessionConfigFetcher: Error getting Firebase Installation ID. Skipping this Session Event.
+03-11 00:45:54.453 13111 13139 W InstallationId: Error getting authentication token.
+03-11 00:45:54.453 13111 13139 W InstallationId: java.lang.IllegalArgumentException: Please set a valid API key. A Firebase API key is required to communicate with Firebase server APIs: It authenticates your project with Google.Please refer to https://firebase.google.com/support/privacy/init-options.
+03-11 00:45:54.453 13111 13139 W InstallationId: 	at com.google.android.gms.common.internal.Preconditions.checkArgument(com.google.android.gms:play-services-basement@@18.3.0:2)
+03-11 00:45:54.453 13111 13139 W InstallationId: 	at com.google.firebase.installations.FirebaseInstallations.preConditionChecks(FirebaseInstallations.java:179)
+03-11 00:45:54.453 13111 13139 W InstallationId: 	at com.google.firebase.installations.FirebaseInstallations.getToken(FirebaseInstallations.java:260)
+03-11 00:45:54.453 13111 13139 W InstallationId: 	at com.google.firebase.sessions.InstallationId$Companion.create(InstallationId.kt:32)
+03-11 00:45:54.453 13111 13139 W InstallationId: 	at com.google.firebase.sessions.SessionFirelogPublisherImpl$logSession$1.invokeSuspend(SessionFirelogPublisher.kt:70)
+03-11 00:45:54.453 13111 13139 W InstallationId: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+03-11 00:45:54.453 13111 13139 W InstallationId: 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+03-11 00:45:54.453 13111 13139 W InstallationId: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+03-11 00:45:54.453 13111 13139 W InstallationId: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+03-11 00:45:54.453 13111 13139 W InstallationId: 	at com.google.firebase.concurrent.CustomThreadFactory.lambda$newThread$0$com-google-firebase-concurrent-CustomThreadFactory(CustomThreadFactory.java:47)
+03-11 00:45:54.453 13111 13139 W InstallationId: 	at com.google.firebase.concurrent.CustomThreadFactory$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+03-11 00:45:54.453 13111 13139 W InstallationId: 	at java.lang.Thread.run(Thread.java:1119)
+03-11 00:45:54.455 13111 13139 W InstallationId: Error getting Firebase installation id .
+03-11 00:45:54.455 13111 13139 W InstallationId: java.lang.IllegalArgumentException: Please set a valid API key. A Firebase API key is required to communicate with Firebase server APIs: It authenticates your project with Google.Please refer to https://firebase.google.com/support/privacy/init-options.
+03-11 00:45:54.455 13111 13139 W InstallationId: 	at com.google.android.gms.common.internal.Preconditions.checkArgument(com.google.android.gms:play-services-basement@@18.3.0:2)
+03-11 00:45:54.455 13111 13139 W InstallationId: 	at com.google.firebase.installations.FirebaseInstallations.preConditionChecks(FirebaseInstallations.java:179)
+03-11 00:45:54.455 13111 13139 W InstallationId: 	at com.google.firebase.installations.FirebaseInstallations.getId(FirebaseInstallations.java:236)
+03-11 00:45:54.455 13111 13139 W InstallationId: 	at com.google.firebase.sessions.InstallationId$Companion.create(InstallationId.kt:40)
+03-11 00:45:54.455 13111 13139 W InstallationId: 	at com.google.firebase.sessions.SessionFirelogPublisherImpl$logSession$1.invokeSuspend(SessionFirelogPublisher.kt:70)
+03-11 00:45:54.455 13111 13139 W InstallationId: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+03-11 00:45:54.455 13111 13139 W InstallationId: 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+03-11 00:45:54.455 13111 13139 W InstallationId: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+03-11 00:45:54.455 13111 13139 W InstallationId: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+03-11 00:45:54.455 13111 13139 W InstallationId: 	at com.google.firebase.concurrent.CustomThreadFactory.lambda$newThread$0$com-google-firebase-concurrent-CustomThreadFactory(CustomThreadFactory.java:47)
+03-11 00:45:54.455 13111 13139 W InstallationId: 	at com.google.firebase.concurrent.CustomThreadFactory$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+03-11 00:45:54.455 13111 13139 W InstallationId: 	at java.lang.Thread.run(Thread.java:1119)
+03-11 00:45:54.456 13111 13135 D SessionLifecycleClient: Notified CRASHLYTICS of new session 23c94b409b1448d8b627f5091d5fd0ec
+03-11 00:45:54.462 13111 13139 D EventGDTLogger: Session Event Type: SESSION_START
+03-11 00:45:54.469 13111 13139 D SessionFirelogPublisher: Successfully logged Session Start event.
+03-11 00:45:54.670  6761  6761 W IPCThreadState: Sending oneway calls to frozen process.
+03-11 00:45:54.703  7373  8588 I FontLog : (REDACTED) Received query %s, URI %s
+03-11 00:45:54.703  7373  8588 I FontLog : (REDACTED) Query [%s] resolved to %s
+03-11 00:45:54.707  7373  8588 I FontLog : (REDACTED) Fetch %s end status %s
+03-11 00:45:54.717  7373  8588 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+03-11 00:45:54.719  7373  8588 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+03-11 00:45:55.182 13111 13115 I r.android.notes: Compiler allocated 5111KB to compile void android.view.ViewRootImpl.performTraversals()
+03-11 00:45:55.499 13111 13129 E FirebaseCrashlytics: Settings request failed.
+03-11 00:45:55.499 13111 13129 E FirebaseCrashlytics: java.io.FileNotFoundException: https://firebase-settings.crashlytics.com/spi/v2/platforms/android/gmp/1:123456789012:android:1234567890abcdef/settings?instance=1f3e7f97bee09b85d2cd908769c06e900d8bb6f0&build_version=1&display_version=1.0&source=1
+03-11 00:45:55.499 13111 13129 E FirebaseCrashlytics: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getInputStream(HttpURLConnectionImpl.java:255)
+03-11 00:45:55.499 13111 13129 E FirebaseCrashlytics: 	at com.android.okhttp.internal.huc.DelegatingHttpsURLConnection.getInputStream(DelegatingHttpsURLConnection.java:211)
+03-11 00:45:55.499 13111 13129 E FirebaseCrashlytics: 	at com.android.okhttp.internal.huc.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:30)
+03-11 00:45:55.499 13111 13129 E FirebaseCrashlytics: 	at com.google.firebase.crashlytics.internal.network.HttpGetRequest.execute(HttpGetRequest.java:84)
+03-11 00:45:55.499 13111 13129 E FirebaseCrashlytics: 	at com.google.firebase.crashlytics.internal.settings.DefaultSettingsSpiCall.invoke(DefaultSettingsSpiCall.java:114)
+03-11 00:45:55.499 13111 13129 E FirebaseCrashlytics: 	at com.google.firebase.crashlytics.internal.settings.SettingsController$1.lambda$then$0$com-google-firebase-crashlytics-internal-settings-SettingsController$1(SettingsController.java:204)
+03-11 00:45:55.499 13111 13129 E FirebaseCrashlytics: 	at com.google.firebase.crashlytics.internal.settings.SettingsController$1$$ExternalSyntheticLambda0.call(D8$$SyntheticClass:0)
+03-11 00:45:55.499 13111 13129 E FirebaseCrashlytics: 	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+03-11 00:45:55.499 13111 13129 E FirebaseCrashlytics: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+03-11 00:45:55.499 13111 13129 E FirebaseCrashlytics: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+03-11 00:45:55.499 13111 13129 E FirebaseCrashlytics: 	at com.google.firebase.concurrent.CustomThreadFactory.lambda$newThread$0$com-google-firebase-concurrent-CustomThreadFactory(CustomThreadFactory.java:47)
+03-11 00:45:55.499 13111 13129 E FirebaseCrashlytics: 	at com.google.firebase.concurrent.CustomThreadFactory$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+03-11 00:45:55.499 13111 13129 E FirebaseCrashlytics: 	at java.lang.Thread.run(Thread.java:1119)
+03-11 00:45:57.274  6830  7777 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+03-11 00:45:57.721  6830  6933 D ActivityManager: freezing 7912 com.google.android.gms
+03-11 00:45:57.728  6830  6933 D ActivityManager: freezing 9191 com.google.android.gms.unstable
+03-11 00:45:57.731  6830  6933 D ActivityManager: freezing 10595 com.google.android.adservices.api
+03-11 00:45:57.923  6830  6983 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+03-11 00:45:57.923  6830  6983 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+03-11 00:45:57.923  6830  6983 D InetDiagMessage: Destroyed live tcp sockets for uids={10209} in 1ms
+03-11 00:45:58.116  6830  6862 D CoreBackPreview: Window{ec2c399 u0 PopupWindow:2b52e39}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@845b5b, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+03-11 00:45:58.705  7055  7055 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+03-11 00:45:58.754  8129  8512 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+03-11 00:45:59.252 13111 13169 D ProfileInstaller: Installing profile for com.hellotractor.android.notes
+03-11 00:45:59.291 13111 13111 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.widget.PopupWindow$PopupDecorView$$ExternalSyntheticLambda1@e4b22c
+03-11 00:45:59.291  6830  6862 D CoreBackPreview: Window{ec2c399 u0 PopupWindow:2b52e39}: Setting back callback null
+03-11 00:45:59.339  6830  6949 I ImeTracker: com.hellotractor.android.notes:32974de9: onRequestHide at ORIGIN_SERVER reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR fromUser false
+03-11 00:45:59.342  7891  7891 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043 
+03-11 00:45:59.343  7891  7891 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+03-11 00:45:59.344  7891  7891 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=com.hellotractor.android.notes, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+03-11 00:45:59.345  7891  7891 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+03-11 00:45:59.345  6830  6862 W PackageConfigPersister: App-specific configuration not found for packageName: com.hellotractor.android.notes and userId: 0
+03-11 00:45:59.346 13111 13111 D InsetsController: hide(ime(), fromIme=false)
+03-11 00:45:59.349 13111 13111 I ImeTracker: com.hellotractor.android.notes:32974de9: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+03-11 00:46:00.843  6830  6862 D CoreBackPreview: Window{d75a8c5 u0 PopupWindow:2b52e39}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e373727, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+03-11 00:46:02.273 13111 13111 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.widget.PopupWindow$PopupDecorView$$ExternalSyntheticLambda1@a523d19
+03-11 00:46:02.273  6830  7845 D CoreBackPreview: Window{d75a8c5 u0 PopupWindow:2b52e39}: Setting back callback null
+03-11 00:46:02.320  6830  6949 I ImeTracker: com.hellotractor.android.notes:743e07ed: onRequestHide at ORIGIN_SERVER reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR fromUser false
+03-11 00:46:02.320 13111 13111 D InsetsController: hide(ime(), fromIme=false)
+03-11 00:46:02.321 13111 13111 I ImeTracker: com.hellotractor.android.notes:743e07ed: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+03-11 00:46:02.322  7891  7891 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043 
+03-11 00:46:02.322  7891  7891 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+03-11 00:46:02.323  7891  7891 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=com.hellotractor.android.notes, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+03-11 00:46:02.323  7891  7891 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+03-11 00:46:02.324  6830  7845 W PackageConfigPersister: App-specific configuration not found for packageName: com.hellotractor.android.notes and userId: 0
+03-11 00:46:04.402  6830  7845 D CoreBackPreview: Window{cec3eb3 u0 PopupWindow:2b52e39}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@80aeda5, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+03-11 00:46:04.495 13111 13116 I r.android.notes: Background concurrent mark compact GC freed 6068KB AllocSpace bytes, 5(100KB) LOS objects, 49% free, 4999KB/9998KB, paused 124us,1.633ms total 117.685ms
+03-11 00:46:05.625 13111 13111 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.widget.PopupWindow$PopupDecorView$$ExternalSyntheticLambda1@aa89ca7
+03-11 00:46:05.625  6830  7792 D CoreBackPreview: Window{cec3eb3 u0 PopupWindow:2b52e39}: Setting back callback null
+03-11 00:46:05.729  6830  6862 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+03-11 00:46:05.749  6760  6794 D AudioFlinger: mixer(0xb4000071f6284770) throttle end: throttle time(35)
+03-11 00:46:05.792  6830  6949 I ImeTracker: com.hellotractor.android.notes:de8ea784: onRequestHide at ORIGIN_SERVER reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR fromUser false
+03-11 00:46:05.796 13111 13111 D InsetsController: hide(ime(), fromIme=false)
+03-11 00:46:05.800 13111 13111 I ImeTracker: com.hellotractor.android.notes:de8ea784: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+03-11 00:46:05.801  7891  7891 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043 
+03-11 00:46:05.802  7891  7891 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+03-11 00:46:05.802  7891  7891 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=com.hellotractor.android.notes, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+03-11 00:46:05.803  7891  7891 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+03-11 00:46:05.803  6830  7815 W PackageConfigPersister: App-specific configuration not found for packageName: com.hellotractor.android.notes and userId: 0
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: Cannot acquire BluetoothActivityEnergyInfo
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: java.util.concurrent.ExecutionException: java.lang.RuntimeException: error: 11
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: 	at java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:372)
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: 	at java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2072)
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: 	at com.android.server.power.stats.BluetoothPowerStatsCollector.collectBluetoothActivityInfo(BluetoothPowerStatsCollector.java:192)
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: 	at com.android.server.power.stats.BluetoothPowerStatsCollector.collectStats(BluetoothPowerStatsCollector.java:155)
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: 	at com.android.server.power.stats.PowerStatsCollector.collectAndDeliverStats(PowerStatsCollector.java:176)
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: 	at com.android.server.power.stats.PowerStatsCollector$$ExternalSyntheticLambda0.run(R8$$SyntheticClass:0)
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: 	at android.os.Handler.handleCallback(Handler.java:995)
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: 	at android.os.Handler.dispatchMessage(Handler.java:103)
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: 	at android.os.Looper.loopOnce(Looper.java:248)
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: 	at android.os.Looper.loop(Looper.java:338)
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: Caused by: java.lang.RuntimeException: error: 11
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: 	at com.android.server.power.stats.BluetoothPowerStatsCollector$1.onBluetoothActivityEnergyInfoError(BluetoothPowerStatsCollector.java:181)
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: 	at android.bluetooth.BluetoothAdapter$OnBluetoothActivityEnergyInfoProxy.lambda$onBluetoothActivityEnergyInfoAvailable$0(BluetoothAdapter.java:1037)
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: 	at android.bluetooth.BluetoothAdapter$OnBluetoothActivityEnergyInfoProxy$$ExternalSyntheticLambda1.run(D8$$SyntheticClass:0)
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: 	at android.bluetooth.BluetoothUtils.lambda$executeFromBinder$0(BluetoothUtils.java:343)
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: 	at android.bluetooth.BluetoothUtils$$ExternalSyntheticLambda1.run(D8$$SyntheticClass:0)
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: 	at com.android.server.SystemServerInitThreadPool$$ExternalSyntheticLambda0.execute(R8$$SyntheticClass:0)
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: 	at android.bluetooth.BluetoothUtils.executeFromBinder(BluetoothUtils.java:343)
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: 	at android.bluetooth.BluetoothAdapter$OnBluetoothActivityEnergyInfoProxy.onBluetoothActivityEnergyInfoAvailable(BluetoothAdapter.java:1035)
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: 	at android.bluetooth.IBluetoothActivityEnergyInfoListener$Stub.onTransact(IBluetoothActivityEnergyInfoListener.java:98)
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: 	at android.os.Binder.execTransactInternal(Binder.java:1426)
+03-11 00:46:05.975  6830  6878 E BluetoothPowerStatsCollector: 	at android.os.Binder.execTransact(Binder.java:1365)
+03-11 00:46:06.034 13111 13141 D HWUI    : endAllActiveAnimators on 0xb4000079060c2b60 (DropDownListView) with handle 0xb4000078a60d7400
+03-11 00:46:06.898  7055  7055 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+03-11 00:46:07.565  6830  7855 D CoreBackPreview: Window{43e511e u0 PopupWindow:2b52e39}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1534b8, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+03-11 00:46:08.638 13111 13111 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.widget.PopupWindow$PopupDecorView$$ExternalSyntheticLambda1@fd5ed52
+03-11 00:46:08.641  6830  7855 D CoreBackPreview: Window{43e511e u0 PopupWindow:2b52e39}: Setting back callback null
+03-11 00:46:08.641  6830  7855 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+03-11 00:46:08.669  6760  6794 D AudioFlinger: mixer(0xb4000071f6284770) throttle end: throttle time(38)
+03-11 00:46:08.691  6830  6949 I ImeTracker: com.hellotractor.android.notes:4ffd950c: onRequestHide at ORIGIN_SERVER reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR fromUser false
+03-11 00:46:08.693 13111 13111 D InsetsController: hide(ime(), fromIme=false)
+03-11 00:46:08.693 13111 13111 I ImeTracker: com.hellotractor.android.notes:4ffd950c: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+03-11 00:46:08.694  7891  7891 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043 
+03-11 00:46:08.695  7891  7891 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+03-11 00:46:08.695  7891  7891 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=com.hellotractor.android.notes, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+03-11 00:46:08.696  7891  7891 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+03-11 00:46:08.698  6830  7792 W PackageConfigPersister: App-specific configuration not found for packageName: com.hellotractor.android.notes and userId: 0
+03-11 00:46:08.760  8129  8512 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+03-11 00:46:08.966 13111 13141 D HWUI    : endAllActiveAnimators on 0xb4000079060c98d0 (DropDownListView) with handle 0xb4000078a60d9f80
+03-11 00:46:09.679  6830  6933 D ActivityManager: freezing 7256 com.android.settings
+03-11 00:46:09.683  6830  6933 D ActivityManager: freezing 8648 com.android.keychain
+03-11 00:46:10.367  6830  7855 D CoreBackPreview: Window{7c644ef u0 PopupWindow:2b52e39}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@dc96201, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+03-11 00:46:11.505 13111 13111 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.widget.PopupWindow$PopupDecorView$$ExternalSyntheticLambda1@a383ebd
+03-11 00:46:11.507  6830  7815 D CoreBackPreview: Window{7c644ef u0 PopupWindow:2b52e39}: Setting back callback null
+03-11 00:46:11.507  6830  7792 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+03-11 00:46:11.560  6830  6949 I ImeTracker: com.hellotractor.android.notes:3f5f8dc4: onRequestHide at ORIGIN_SERVER reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR fromUser false
+03-11 00:46:11.562 13111 13111 D InsetsController: hide(ime(), fromIme=false)
+03-11 00:46:11.562 13111 13111 I ImeTracker: com.hellotractor.android.notes:3f5f8dc4: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+03-11 00:46:11.562  7891  7891 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043 
+03-11 00:46:11.569  7891  7891 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+03-11 00:46:11.569  7891  7891 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=com.hellotractor.android.notes, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+03-11 00:46:11.569  7891  7891 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+03-11 00:46:11.570  6830  7855 W PackageConfigPersister: App-specific configuration not found for packageName: com.hellotractor.android.notes and userId: 0
+03-11 00:46:11.832 13111 13141 D HWUI    : endAllActiveAnimators on 0xb4000079060c6550 (DropDownListView) with handle 0xb4000078a60e06d0
+03-11 00:46:13.969  6830  7845 D CoreBackPreview: Window{ab847df u0 PopupWindow:2b52e39}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6dcd71, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+03-11 00:46:14.606  6765 10638 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 3354304
+03-11 00:46:14.606  6765 10638 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: joining consumeThread
+03-11 00:46:14.619  6765 13176 D android.hardware.audio@7.1-impl.ranchu: consumeThread: exiting
+03-11 00:46:14.619  6765 10638 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: stopping PCM stream
+03-11 00:46:14.833  7055  7055 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+03-11 00:46:15.125 13111 13111 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.widget.PopupWindow$PopupDecorView$$ExternalSyntheticLambda1@d88647
+03-11 00:46:15.126  6830  7792 D CoreBackPreview: Window{ab847df u0 PopupWindow:2b52e39}: Setting back callback null
+03-11 00:46:15.174  6830  6949 I ImeTracker: com.hellotractor.android.notes:e68ee8c9: onRequestHide at ORIGIN_SERVER reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR fromUser false
+03-11 00:46:15.176 13111 13111 D InsetsController: hide(ime(), fromIme=false)
+03-11 00:46:15.176 13111 13111 I ImeTracker: com.hellotractor.android.notes:e68ee8c9: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+03-11 00:46:15.208  7891  7891 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043 
+03-11 00:46:15.212  7891  7891 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+03-11 00:46:15.221  7891  7891 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=com.hellotractor.android.notes, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+03-11 00:46:15.224  7891  7891 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+03-11 00:46:15.226  6830  7792 W PackageConfigPersister: App-specific configuration not found for packageName: com.hellotractor.android.notes and userId: 0
+03-11 00:46:18.765  8129  8512 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+03-11 00:46:22.770  7055  7055 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+03-11 00:46:25.231  7708  7899 I bdee    : (REDACTED) getHotwordActive::active query: %s, watch: %s, devices connected: %s
+03-11 00:46:28.755  8129  8512 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+03-11 00:46:30.705  7055  7055 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+03-11 00:46:38.768  8129  8512 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+03-11 00:46:38.900  7055  7055 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+03-11 00:46:46.707 13111 13133 I TRuntime.CctTransportBackend: Making request to: https://firebaselogging-pa.googleapis.com/v1/firelog/legacy/batchlog
+03-11 00:46:46.833  7055  7055 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+03-11 00:46:48.779  8129  8512 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+03-11 00:46:49.648 13111 13133 I TRuntime.CctTransportBackend: Status Code: 200
+03-11 00:46:54.768  7055  7055 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+03-11 00:46:58.773  8129  8512 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+03-11 00:47:02.705  7055  7055 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+03-11 00:47:08.773  8129  8512 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+03-11 00:47:10.898  7055  7055 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+03-11 00:47:12.353  7156  7283 D ApfFilter: (wlan0): Adding RA fe80::2 -> ff02::1 1800s fec0::/64 86400s/14400s 
+03-11 00:47:18.324  6830  6862 W AppOps  : Noting op not finished: uid 10148 pkg com.google.android.gms code 113 startTime of in progress event=1773185268106
+03-11 00:47:18.359  6830  7845 W AppOps  : Noting op not finished: uid 10148 pkg com.google.android.gms code 79 startTime of in progress event=1773185268106
+03-11 00:47:18.376  7373  7782 I ActivityScheduler: nextTriggerTime: 10638631, in 238096ms, detectorType: 39, FULL_TYPE alarmWindowMillis: 80000
+03-11 00:47:18.782  8129  8512 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+03-11 00:47:18.832  7055  7055 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+03-11 00:47:19.330  6830  6862 W AppOps  : Noting op not finished: uid 10148 pkg com.google.android.gms code 113 startTime of in progress event=1773185268106
+03-11 00:47:25.224  7708  7974 I bdee    : (REDACTED) getHotwordActive::active query: %s, watch: %s, devices connected: %s
+03-11 00:47:26.769  7055  7055 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+03-11 00:47:28.782  8129  8512 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
