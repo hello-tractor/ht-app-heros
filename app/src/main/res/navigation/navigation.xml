@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/navigation"
+    app:startDestination="@id/farmsFragment">
+
+    <fragment
+        android:id="@+id/farmsFragment"
+        android:name="com.hellotractor.notes.presentation.ui.NotesFragment"
+        android:label="FarmsFragment" />
+</navigation>
