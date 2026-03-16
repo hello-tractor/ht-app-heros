@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "1014650599082",
+    "project_id": "fir-upload-c1efe",
+    "storage_bucket": "fir-upload-c1efe.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1014650599082:android:6f08c333a61e4f91a1c2d3",
+        "android_client_info": {
+          "package_name": "com.example.firebaseupload"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPNfWCA-Ce7CVQbqYBo1b0CmN-apLkC3A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1014650599082:android:dd7d0e143126ca5da1c2d3",
+        "android_client_info": {
+          "package_name": "com.hellotractor.android.notes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPNfWCA-Ce7CVQbqYBo1b0CmN-apLkC3A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1014650599082:android:c0cbb52b2568aaf0a1c2d3",
+        "android_client_info": {
+          "package_name": "com.hellotractor.notes.presentation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPNfWCA-Ce7CVQbqYBo1b0CmN-apLkC3A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

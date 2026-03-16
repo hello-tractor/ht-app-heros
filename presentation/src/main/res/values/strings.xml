@@ -1,0 +1,4 @@
+<resources>
+    <string name="error_text">An error occurred while fetching notes</string>
+    <string name="empty_text">No note found</string>
+</resources>
